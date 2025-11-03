@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_l0dq9oi5_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1915" HEIGHT="2828" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1915" HEIGHT="2828">
+				<ComposedBlock ID="cblock_0" HPOS="849" VPOS="176" WIDTH="241" HEIGHT="22">
+					<TextBlock ID="block_0" HPOS="849" VPOS="176" WIDTH="241" HEIGHT="22">
+						<TextLine ID="line_0" HPOS="849" VPOS="176" WIDTH="241" HEIGHT="22">
+							<String ID="string_0" HPOS="849" VPOS="176" WIDTH="241" HEIGHT="22" WC="0.49" CONTENT="SAKREGISTER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_1" HPOS="77" VPOS="362" WIDTH="906" HEIGHT="2135">
+					<TextBlock ID="block_1" HPOS="77" VPOS="362" WIDTH="903" HEIGHT="78">
+						<TextLine ID="line_1" HPOS="77" VPOS="362" WIDTH="903" HEIGHT="37">
+							<String ID="string_1" HPOS="77" VPOS="364" WIDTH="353" HEIGHT="35" WC="0.92" CONTENT="Moderskapspenning"/><SP WIDTH="28" VPOS="364" HPOS="430"/>
+							<String ID="string_2" HPOS="458" VPOS="373" WIDTH="32" HEIGHT="19" WC="0.93" CONTENT="se"/><SP WIDTH="28" VPOS="373" HPOS="490"/>
+							<String ID="string_3" HPOS="518" VPOS="362" WIDTH="287" HEIGHT="37" WC="0.91" CONTENT="Familjepolitiska"/><SP WIDTH="27" VPOS="362" HPOS="805"/>
+							<String ID="string_4" HPOS="832" VPOS="362" WIDTH="148" HEIGHT="36" WC="0.96" CONTENT="åtgärder"/>
+						</TextLine>
+						<TextLine ID="line_2" HPOS="133" VPOS="410" WIDTH="46" HEIGHT="30">
+							<String ID="string_5" HPOS="133" VPOS="410" WIDTH="46" HEIGHT="30" WC="0.96" CONTENT="(2)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_2" HPOS="79" VPOS="452" WIDTH="783" HEIGHT="36">
+						<TextLine ID="line_3" HPOS="79" VPOS="452" WIDTH="783" HEIGHT="36">
+							<String ID="string_6" HPOS="79" VPOS="454" WIDTH="372" HEIGHT="34" WC="0.91" CONTENT="Montessoripedagogik"/><SP WIDTH="15" VPOS="454" HPOS="451"/>
+							<String ID="string_7" HPOS="466" VPOS="461" WIDTH="33" HEIGHT="20" WC="0.96" CONTENT="se"/><SP WIDTH="14" VPOS="461" HPOS="499"/>
+							<String ID="string_8" HPOS="513" VPOS="452" WIDTH="285" HEIGHT="36" WC="0.95" CONTENT="Lärarutbildning"/><SP WIDTH="19" VPOS="452" HPOS="798"/>
+							<String ID="string_9" HPOS="817" VPOS="453" WIDTH="45" HEIGHT="31" WC="0.95" CONTENT="(5)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_3" HPOS="78" VPOS="497" WIDTH="582" HEIGHT="36">
+						<TextLine ID="line_4" HPOS="78" VPOS="497" WIDTH="582" HEIGHT="36">
+							<String ID="string_10" HPOS="78" VPOS="498" WIDTH="199" HEIGHT="35" WC="0.91" CONTENT="Mopedbilar"/><SP WIDTH="15" VPOS="498" HPOS="277"/>
+							<String ID="string_11" HPOS="292" VPOS="507" WIDTH="32" HEIGHT="18" WC="0.96" CONTENT="se"/><SP WIDTH="13" VPOS="507" HPOS="324"/>
+							<String ID="string_12" HPOS="337" VPOS="497" WIDTH="258" HEIGHT="36" WC="0.96" CONTENT="Handikappade"/><SP WIDTH="19" VPOS="497" HPOS="595"/>
+							<String ID="string_13" HPOS="614" VPOS="498" WIDTH="46" HEIGHT="31" WC="0.96" CONTENT="(2)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_4" HPOS="79" VPOS="542" WIDTH="816" HEIGHT="36">
+						<TextLine ID="line_5" HPOS="79" VPOS="542" WIDTH="816" HEIGHT="36">
+							<String ID="string_14" HPOS="79" VPOS="542" WIDTH="151" HEIGHT="36" WC="0.96" CONTENT="Mopeder"/><SP WIDTH="15" VPOS="542" HPOS="230"/>
+							<String ID="string_15" HPOS="245" VPOS="550" WIDTH="32" HEIGHT="20" WC="0.95" CONTENT="se"/><SP WIDTH="18" VPOS="550" HPOS="277"/>
+							<String ID="string_16" HPOS="295" VPOS="542" WIDTH="260" HEIGHT="35" WC="0.96" CONTENT="Trafiksäkerhet"/><SP WIDTH="18" VPOS="542" HPOS="555"/>
+							<String ID="string_17" HPOS="573" VPOS="542" WIDTH="82" HEIGHT="32" WC="0.92" CONTENT="(18),"/><SP WIDTH="17" VPOS="542" HPOS="655"/>
+							<String ID="string_18" HPOS="672" VPOS="542" WIDTH="162" HEIGHT="35" WC="0.90" CONTENT="Vägtrafik"/><SP WIDTH="19" VPOS="542" HPOS="834"/>
+							<String ID="string_19" HPOS="853" VPOS="542" WIDTH="42" HEIGHT="33" WC="0.96" CONTENT="(4,"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_5" HPOS="129" VPOS="588" WIDTH="49" HEIGHT="31">
+						<TextLine ID="line_6" HPOS="129" VPOS="588" WIDTH="49" HEIGHT="31">
+							<String ID="string_20" HPOS="129" VPOS="588" WIDTH="49" HEIGHT="31" WC="0.93" CONTENT="11)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_6" HPOS="78" VPOS="631" WIDTH="592" HEIGHT="35">
+						<TextLine ID="line_7" HPOS="78" VPOS="631" WIDTH="592" HEIGHT="35">
+							<String ID="string_21" HPOS="78" VPOS="632" WIDTH="158" HEIGHT="27" WC="0.95" CONTENT="Motioner"/><SP WIDTH="14" VPOS="632" HPOS="236"/>
+							<String ID="string_22" HPOS="250" VPOS="640" WIDTH="33" HEIGHT="18" WC="0.96" CONTENT="se"/><SP WIDTH="14" VPOS="640" HPOS="283"/>
+							<String ID="string_23" HPOS="297" VPOS="631" WIDTH="182" HEIGHT="35" WC="0.95" CONTENT="Riksdagen"/><SP WIDTH="22" VPOS="631" HPOS="479"/>
+							<String ID="string_24" HPOS="501" VPOS="632" WIDTH="41" HEIGHT="32" WC="0.95" CONTENT="(4,"/><SP WIDTH="17" VPOS="632" HPOS="542"/>
+							<String ID="string_25" HPOS="559" VPOS="633" WIDTH="45" HEIGHT="31" WC="0.92" CONTENT="12,"/><SP WIDTH="15" VPOS="633" HPOS="604"/>
+							<String ID="string_26" HPOS="619" VPOS="633" WIDTH="51" HEIGHT="30" WC="0.92" CONTENT="33)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_7" HPOS="78" VPOS="677" WIDTH="902" HEIGHT="441">
+						<TextLine ID="line_8" HPOS="78" VPOS="677" WIDTH="901" HEIGHT="37">
+							<String ID="string_27" HPOS="78" VPOS="681" WIDTH="196" HEIGHT="32" WC="0.91" CONTENT="Motionstid,"/><SP WIDTH="29" VPOS="681" HPOS="274"/>
+							<String ID="string_28" HPOS="303" VPOS="680" WIDTH="160" HEIGHT="34" WC="0.96" CONTENT="Förlängd"/><SP WIDTH="28" VPOS="680" HPOS="463"/>
+							<String ID="string_29" HPOS="491" VPOS="688" WIDTH="32" HEIGHT="19" WC="0.92" CONTENT="se"/><SP WIDTH="28" VPOS="688" HPOS="523"/>
+							<String ID="string_30" HPOS="551" VPOS="677" WIDTH="332" HEIGHT="36" WC="0.91" CONTENT="Bostadsproduktion"/><SP WIDTH="35" VPOS="677" HPOS="883"/>
+							<String ID="string_31" HPOS="918" VPOS="678" WIDTH="61" HEIGHT="32" WC="0.89" CONTENT="(2),"/>
+						</TextLine>
+						<TextLine ID="line_9" HPOS="127" VPOS="722" WIDTH="853" HEIGHT="38">
+							<String ID="string_32" HPOS="127" VPOS="725" WIDTH="327" HEIGHT="35" WC="0.91" CONTENT="Byggnadsstyrelsen"/><SP WIDTH="51" VPOS="725" HPOS="454"/>
+							<String ID="string_33" HPOS="505" VPOS="724" WIDTH="60" HEIGHT="32" WC="0.87" CONTENT="(1),"/><SP WIDTH="45" VPOS="724" HPOS="565"/>
+							<String ID="string_34" HPOS="610" VPOS="724" WIDTH="251" HEIGHT="26" WC="0.87" CONTENT="Försvarsväsen"/><SP WIDTH="21" VPOS="724" HPOS="861"/>
+							<String ID="string_35" HPOS="882" VPOS="718" WIDTH="9" HEIGHT="46" WC="0.11" CONTENT="="/><SP WIDTH="19" VPOS="718" HPOS="891"/>
+							<String ID="string_36" HPOS="910" VPOS="722" WIDTH="70" HEIGHT="30" WC="0.73" CONTENT="(all-"/>
+						</TextLine>
+						<TextLine ID="line_10" HPOS="127" VPOS="767" WIDTH="852" HEIGHT="36">
+							<String ID="string_37" HPOS="127" VPOS="771" WIDTH="104" HEIGHT="29" WC="0.92" CONTENT="mänt)"/><SP WIDTH="24" VPOS="771" HPOS="231"/>
+							<String ID="string_38" HPOS="255" VPOS="770" WIDTH="81" HEIGHT="32" WC="0.95" CONTENT="(24),"/><SP WIDTH="16" VPOS="770" HPOS="336"/>
+							<String ID="string_39" HPOS="352" VPOS="768" WIDTH="319" HEIGHT="35" WC="0.95" CONTENT="Handelshögskolan"/><SP WIDTH="17" VPOS="768" HPOS="671"/>
+							<String ID="string_40" HPOS="688" VPOS="768" WIDTH="9" HEIGHT="26" WC="0.96" CONTENT="i"/><SP WIDTH="15" VPOS="768" HPOS="697"/>
+							<String ID="string_41" HPOS="712" VPOS="767" WIDTH="185" HEIGHT="28" WC="0.96" CONTENT="Stockholm"/><SP WIDTH="21" VPOS="767" HPOS="897"/>
+							<String ID="string_42" HPOS="918" VPOS="768" WIDTH="61" HEIGHT="31" WC="0.87" CONTENT="(1),"/>
+						</TextLine>
+						<TextLine ID="line_11" HPOS="126" VPOS="811" WIDTH="852" HEIGHT="39">
+							<String ID="string_43" HPOS="126" VPOS="813" WIDTH="308" HEIGHT="37" WC="0.90" CONTENT="Hyreslagstiftning"/><SP WIDTH="22" VPOS="813" HPOS="434"/>
+							<String ID="string_44" HPOS="456" VPOS="814" WIDTH="61" HEIGHT="32" WC="0.93" CONTENT="(1),"/><SP WIDTH="18" VPOS="814" HPOS="517"/>
+							<String ID="string_45" HPOS="535" VPOS="813" WIDTH="110" HEIGHT="26" WC="0.92" CONTENT="Hälso-"/><SP WIDTH="18" VPOS="813" HPOS="645"/>
+							<String ID="string_46" HPOS="663" VPOS="813" WIDTH="60" HEIGHT="26" WC="0.96" CONTENT="och"/><SP WIDTH="18" VPOS="813" HPOS="723"/>
+							<String ID="string_47" HPOS="741" VPOS="812" WIDTH="153" HEIGHT="35" WC="0.96" CONTENT="sjukvård"/><SP WIDTH="23" VPOS="812" HPOS="894"/>
+							<String ID="string_48" HPOS="917" VPOS="811" WIDTH="61" HEIGHT="33" WC="0.92" CONTENT="(2),"/>
+						</TextLine>
+						<TextLine ID="line_12" HPOS="126" VPOS="856" WIDTH="853" HEIGHT="37">
+							<String ID="string_49" HPOS="126" VPOS="859" WIDTH="164" HEIGHT="28" WC="0.96" CONTENT="Jordbruk"/><SP WIDTH="26" VPOS="859" HPOS="290"/>
+							<String ID="string_50" HPOS="316" VPOS="859" WIDTH="62" HEIGHT="32" WC="0.96" CONTENT="(3),"/><SP WIDTH="20" VPOS="859" HPOS="378"/>
+							<String ID="string_51" HPOS="398" VPOS="857" WIDTH="309" HEIGHT="36" WC="0.96" CONTENT="Konsumentfrågor"/><SP WIDTH="25" VPOS="857" HPOS="707"/>
+							<String ID="string_52" HPOS="732" VPOS="857" WIDTH="61" HEIGHT="33" WC="0.92" CONTENT="(3),"/><SP WIDTH="20" VPOS="857" HPOS="793"/>
+							<String ID="string_53" HPOS="813" VPOS="856" WIDTH="166" HEIGHT="28" WC="0.91" CONTENT="Kreditvä-"/>
+						</TextLine>
+						<TextLine ID="line_13" HPOS="126" VPOS="902" WIDTH="852" HEIGHT="35">
+							<String ID="string_54" HPOS="126" VPOS="912" WIDTH="55" HEIGHT="19" WC="0.96" CONTENT="sen"/><SP WIDTH="30" VPOS="912" HPOS="181"/>
+							<String ID="string_55" HPOS="211" VPOS="905" WIDTH="61" HEIGHT="32" WC="0.93" CONTENT="(4),"/><SP WIDTH="25" VPOS="905" HPOS="272"/>
+							<String ID="string_56" HPOS="297" VPOS="903" WIDTH="340" HEIGHT="28" WC="0.89" CONTENT="Lantbruksnämnder"/><SP WIDTH="28" VPOS="903" HPOS="637"/>
+							<String ID="string_57" HPOS="665" VPOS="904" WIDTH="61" HEIGHT="31" WC="0.95" CONTENT="(2),"/><SP WIDTH="24" VPOS="904" HPOS="726"/>
+							<String ID="string_58" HPOS="750" VPOS="902" WIDTH="138" HEIGHT="35" WC="0.95" CONTENT="Luftfart"/><SP WIDTH="28" VPOS="902" HPOS="888"/>
+							<String ID="string_59" HPOS="916" VPOS="902" WIDTH="62" HEIGHT="33" WC="0.96" CONTENT="(1),"/>
+						</TextLine>
+						<TextLine ID="line_14" HPOS="128" VPOS="946" WIDTH="849" HEIGHT="37">
+							<String ID="string_60" HPOS="128" VPOS="948" WIDTH="285" HEIGHT="35" WC="0.91" CONTENT="Lärarutbildning"/><SP WIDTH="57" VPOS="948" HPOS="413"/>
+							<String ID="string_61" HPOS="470" VPOS="949" WIDTH="60" HEIGHT="32" WC="0.80" CONTENT="(1),"/><SP WIDTH="53" VPOS="949" HPOS="530"/>
+							<String ID="string_62" HPOS="583" VPOS="947" WIDTH="278" HEIGHT="29" WC="0.85" CONTENT="Naturvårdsverk"/><SP WIDTH="55" VPOS="947" HPOS="861"/>
+							<String ID="string_63" HPOS="916" VPOS="946" WIDTH="61" HEIGHT="34" WC="0.73" CONTENT="(1),"/>
+						</TextLine>
+						<TextLine ID="line_15" HPOS="127" VPOS="992" WIDTH="852" HEIGHT="34">
+							<String ID="string_64" HPOS="127" VPOS="994" WIDTH="159" HEIGHT="27" WC="0.91" CONTENT="Planverk"/><SP WIDTH="25" VPOS="994" HPOS="286"/>
+							<String ID="string_65" HPOS="311" VPOS="995" WIDTH="61" HEIGHT="31" WC="0.95" CONTENT="(1),"/><SP WIDTH="20" VPOS="995" HPOS="372"/>
+							<String ID="string_66" HPOS="392" VPOS="993" WIDTH="186" HEIGHT="27" WC="0.96" CONTENT="Postverket"/><SP WIDTH="25" VPOS="993" HPOS="578"/>
+							<String ID="string_67" HPOS="603" VPOS="993" WIDTH="61" HEIGHT="32" WC="0.93" CONTENT="(1),"/><SP WIDTH="21" VPOS="993" HPOS="664"/>
+							<String ID="string_68" HPOS="685" VPOS="993" WIDTH="206" HEIGHT="27" WC="0.89" CONTENT="Skatteväsen"/><SP WIDTH="24" VPOS="993" HPOS="891"/>
+							<String ID="string_69" HPOS="915" VPOS="992" WIDTH="64" HEIGHT="31" WC="0.89" CONTENT="(in-"/>
+						</TextLine>
+						<TextLine ID="line_16" HPOS="127" VPOS="1037" WIDTH="852" HEIGHT="36">
+							<String ID="string_70" HPOS="127" VPOS="1039" WIDTH="205" HEIGHT="30" WC="0.90" CONTENT="komstskatt)"/><SP WIDTH="53" VPOS="1039" HPOS="332"/>
+							<String ID="string_71" HPOS="385" VPOS="1038" WIDTH="81" HEIGHT="33" WC="0.93" CONTENT="(15),"/><SP WIDTH="47" VPOS="1038" HPOS="466"/>
+							<String ID="string_72" HPOS="513" VPOS="1037" WIDTH="355" HEIGHT="36" WC="0.86" CONTENT="Trafiksäkerhetsverk"/><SP WIDTH="50" VPOS="1037" HPOS="868"/>
+							<String ID="string_73" HPOS="918" VPOS="1037" WIDTH="61" HEIGHT="33" WC="0.90" CONTENT="(1),"/>
+						</TextLine>
+						<TextLine ID="line_17" HPOS="129" VPOS="1083" WIDTH="361" HEIGHT="35">
+							<String ID="string_74" HPOS="129" VPOS="1083" WIDTH="296" HEIGHT="35" WC="0.96" CONTENT="Vuxenutbildning"/><SP WIDTH="20" VPOS="1083" HPOS="425"/>
+							<String ID="string_75" HPOS="445" VPOS="1083" WIDTH="45" HEIGHT="31" WC="0.96" CONTENT="(1)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_8" HPOS="79" VPOS="1127" WIDTH="721" HEIGHT="32">
+						<TextLine ID="line_18" HPOS="79" VPOS="1127" WIDTH="721" HEIGHT="32">
+							<String ID="string_76" HPOS="79" VPOS="1129" WIDTH="342" HEIGHT="27" WC="0.91" CONTENT="Motionsverksamhet"/><SP WIDTH="13" VPOS="1129" HPOS="421"/>
+							<String ID="string_77" HPOS="434" VPOS="1137" WIDTH="32" HEIGHT="18" WC="0.93" CONTENT="se"/><SP WIDTH="17" VPOS="1137" HPOS="466"/>
+							<String ID="string_78" HPOS="483" VPOS="1127" WIDTH="233" HEIGHT="28" WC="0.90" CONTENT="Universileten"/><SP WIDTH="19" VPOS="1127" HPOS="716"/>
+							<String ID="string_79" HPOS="735" VPOS="1128" WIDTH="65" HEIGHT="31" WC="0.95" CONTENT="(37)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_9" HPOS="79" VPOS="1172" WIDTH="724" HEIGHT="36">
+						<TextLine ID="line_19" HPOS="79" VPOS="1172" WIDTH="724" HEIGHT="36">
+							<String ID="string_80" HPOS="79" VPOS="1174" WIDTH="236" HEIGHT="34" WC="0.90" CONTENT="Motoravgaser"/><SP WIDTH="14" VPOS="1174" HPOS="315"/>
+							<String ID="string_81" HPOS="329" VPOS="1181" WIDTH="32" HEIGHT="19" WC="0.95" CONTENT="se"/><SP WIDTH="14" VPOS="1181" HPOS="361"/>
+							<String ID="string_82" HPOS="375" VPOS="1173" WIDTH="281" HEIGHT="34" WC="0.96" CONTENT="Interpellationer"/><SP WIDTH="19" VPOS="1173" HPOS="656"/>
+							<String ID="string_83" HPOS="675" VPOS="1172" WIDTH="42" HEIGHT="30" WC="0.73" CONTENT="(II"/><SP WIDTH="16" VPOS="1172" HPOS="717"/>
+							<String ID="string_84" HPOS="733" VPOS="1173" WIDTH="70" HEIGHT="30" WC="0.95" CONTENT="131)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_10" HPOS="79" VPOS="1217" WIDTH="702" HEIGHT="31">
+						<TextLine ID="line_20" HPOS="79" VPOS="1217" WIDTH="702" HEIGHT="31">
+							<String ID="string_85" HPOS="79" VPOS="1218" WIDTH="194" HEIGHT="28" WC="0.96" CONTENT="Motorbåtar"/><SP WIDTH="14" VPOS="1218" HPOS="273"/>
+							<String ID="string_86" HPOS="287" VPOS="1226" WIDTH="32" HEIGHT="19" WC="0.93" CONTENT="se"/><SP WIDTH="14" VPOS="1226" HPOS="319"/>
+							<String ID="string_87" HPOS="333" VPOS="1217" WIDTH="206" HEIGHT="28" WC="0.90" CONTENT="Skatteväsen"/><SP WIDTH="18" VPOS="1217" HPOS="539"/>
+							<String ID="string_88" HPOS="557" VPOS="1217" WIDTH="156" HEIGHT="31" WC="0.91" CONTENT="(acciser)"/><SP WIDTH="22" VPOS="1217" HPOS="713"/>
+							<String ID="string_89" HPOS="735" VPOS="1217" WIDTH="46" HEIGHT="31" WC="0.95" CONTENT="(2)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_11" HPOS="79" VPOS="1262" WIDTH="625" HEIGHT="35">
+						<TextLine ID="line_21" HPOS="79" VPOS="1262" WIDTH="625" HEIGHT="35">
+							<String ID="string_90" HPOS="79" VPOS="1263" WIDTH="216" HEIGHT="34" WC="0.95" CONTENT="Motorcyklar"/><SP WIDTH="14" VPOS="1263" HPOS="295"/>
+							<String ID="string_91" HPOS="309" VPOS="1270" WIDTH="32" HEIGHT="19" WC="0.95" CONTENT="se"/><SP WIDTH="18" VPOS="1270" HPOS="341"/>
+							<String ID="string_92" HPOS="359" VPOS="1262" WIDTH="260" HEIGHT="35" WC="0.96" CONTENT="Trafiksäkerhet"/><SP WIDTH="19" VPOS="1262" HPOS="619"/>
+							<String ID="string_93" HPOS="638" VPOS="1262" WIDTH="66" HEIGHT="31" WC="0.96" CONTENT="(18)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_12" HPOS="78" VPOS="1306" WIDTH="901" HEIGHT="125">
+						<TextLine ID="line_22" HPOS="78" VPOS="1306" WIDTH="901" HEIGHT="36">
+							<String ID="string_94" HPOS="78" VPOS="1307" WIDTH="220" HEIGHT="27" WC="0.96" CONTENT="Motorfordon"/><SP WIDTH="25" VPOS="1307" HPOS="298"/>
+							<String ID="string_95" HPOS="323" VPOS="1316" WIDTH="32" HEIGHT="19" WC="0.96" CONTENT="se"/><SP WIDTH="23" VPOS="1316" HPOS="355"/>
+							<String ID="string_96" HPOS="378" VPOS="1307" WIDTH="257" HEIGHT="35" WC="0.94" CONTENT="Handikappade"/><SP WIDTH="29" VPOS="1307" HPOS="635"/>
+							<String ID="string_97" HPOS="664" VPOS="1306" WIDTH="61" HEIGHT="33" WC="0.96" CONTENT="(1),"/><SP WIDTH="23" VPOS="1306" HPOS="725"/>
+							<String ID="string_98" HPOS="748" VPOS="1306" WIDTH="162" HEIGHT="28" WC="0.93" CONTENT="Nordiska"/><SP WIDTH="22" VPOS="1306" HPOS="910"/>
+							<String ID="string_99" HPOS="932" VPOS="1306" WIDTH="47" HEIGHT="27" WC="0.90" CONTENT="rå-"/>
+						</TextLine>
+						<TextLine ID="line_23" HPOS="128" VPOS="1352" WIDTH="851" HEIGHT="35">
+							<String ID="string_100" HPOS="128" VPOS="1352" WIDTH="68" HEIGHT="27" WC="0.95" CONTENT="dets"/><SP WIDTH="30" VPOS="1352" HPOS="196"/>
+							<String ID="string_101" HPOS="226" VPOS="1352" WIDTH="137" HEIGHT="27" WC="0.96" CONTENT="svenska"/><SP WIDTH="29" VPOS="1352" HPOS="363"/>
+							<String ID="string_102" HPOS="392" VPOS="1352" WIDTH="179" HEIGHT="35" WC="0.95" CONTENT="delegation"/><SP WIDTH="35" VPOS="1352" HPOS="571"/>
+							<String ID="string_103" HPOS="606" VPOS="1352" WIDTH="81" HEIGHT="32" WC="0.95" CONTENT="(14),"/><SP WIDTH="33" VPOS="1352" HPOS="687"/>
+							<String ID="string_104" HPOS="720" VPOS="1352" WIDTH="259" HEIGHT="34" WC="0.95" CONTENT="Trafiksäkerhet"/>
+						</TextLine>
+						<TextLine ID="line_24" HPOS="133" VPOS="1396" WIDTH="261" HEIGHT="35">
+							<String ID="string_105" HPOS="133" VPOS="1397" WIDTH="81" HEIGHT="32" WC="0.93" CONTENT="(17),"/><SP WIDTH="17" VPOS="1397" HPOS="214"/>
+							<String ID="string_106" HPOS="231" VPOS="1396" WIDTH="163" HEIGHT="35" WC="0.91" CONTENT="Vägtrafik"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_13" HPOS="78" VPOS="1441" WIDTH="896" HEIGHT="32">
+						<TextLine ID="line_25" HPOS="78" VPOS="1441" WIDTH="896" HEIGHT="32">
+							<String ID="string_107" HPOS="78" VPOS="1441" WIDTH="325" HEIGHT="28" WC="0.90" CONTENT="Motorfordonsskatt"/><SP WIDTH="28" VPOS="1441" HPOS="403"/>
+							<String ID="string_108" HPOS="431" VPOS="1450" WIDTH="32" HEIGHT="19" WC="0.93" CONTENT="se"/><SP WIDTH="27" VPOS="1450" HPOS="463"/>
+							<String ID="string_109" HPOS="490" VPOS="1441" WIDTH="206" HEIGHT="27" WC="0.92" CONTENT="Skalteväsen"/><SP WIDTH="32" VPOS="1441" HPOS="696"/>
+							<String ID="string_110" HPOS="728" VPOS="1441" WIDTH="163" HEIGHT="31" WC="0.95" CONTENT="(allmänt)"/><SP WIDTH="38" VPOS="1441" HPOS="891"/>
+							<String ID="string_111" HPOS="929" VPOS="1442" WIDTH="45" HEIGHT="31" WC="0.83" CONTENT="(1)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_14" HPOS="79" VPOS="1486" WIDTH="691" HEIGHT="35">
+						<TextLine ID="line_26" HPOS="79" VPOS="1486" WIDTH="691" HEIGHT="35">
+							<String ID="string_112" HPOS="79" VPOS="1486" WIDTH="262" HEIGHT="35" WC="0.92" CONTENT="Motortävlingar"/><SP WIDTH="14" VPOS="1486" HPOS="341"/>
+							<String ID="string_113" HPOS="355" VPOS="1495" WIDTH="32" HEIGHT="18" WC="0.97" CONTENT="se"/><SP WIDTH="13" VPOS="1495" HPOS="387"/>
+							<String ID="string_114" HPOS="400" VPOS="1486" WIDTH="280" HEIGHT="35" WC="0.95" CONTENT="Interpellationer"/><SP WIDTH="19" VPOS="1486" HPOS="680"/>
+							<String ID="string_115" HPOS="699" VPOS="1486" WIDTH="26" HEIGHT="31" WC="0.93" CONTENT="(I"/><SP WIDTH="15" VPOS="1486" HPOS="725"/>
+							<String ID="string_116" HPOS="740" VPOS="1486" WIDTH="30" HEIGHT="31" WC="0.96" CONTENT="6)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_15" HPOS="78" VPOS="1530" WIDTH="896" HEIGHT="36">
+						<TextLine ID="line_27" HPOS="78" VPOS="1530" WIDTH="896" HEIGHT="36">
+							<String ID="string_117" HPOS="78" VPOS="1531" WIDTH="200" HEIGHT="34" WC="0.96" CONTENT="Motorvägar"/><SP WIDTH="31" VPOS="1531" HPOS="278"/>
+							<String ID="string_118" HPOS="309" VPOS="1539" WIDTH="32" HEIGHT="19" WC="0.95" CONTENT="se"/><SP WIDTH="33" VPOS="1539" HPOS="341"/>
+							<String ID="string_119" HPOS="374" VPOS="1530" WIDTH="210" HEIGHT="36" WC="0.96" CONTENT="Väghållning"/><SP WIDTH="34" VPOS="1530" HPOS="584"/>
+							<String ID="string_120" HPOS="618" VPOS="1531" WIDTH="60" HEIGHT="32" WC="0.93" CONTENT="(3),"/><SP WIDTH="34" VPOS="1531" HPOS="678"/>
+							<String ID="string_121" HPOS="712" VPOS="1530" WIDTH="162" HEIGHT="35" WC="0.91" CONTENT="Vägtrafik"/><SP WIDTH="35" VPOS="1530" HPOS="874"/>
+							<String ID="string_122" HPOS="909" VPOS="1532" WIDTH="65" HEIGHT="31" WC="0.94" CONTENT="(11)"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_16" HPOS="78" VPOS="1582" WIDTH="141" HEIGHT="30">
+						<TextLine ID="line_28" HPOS="78" VPOS="1582" WIDTH="141" HEIGHT="30">
+							<String ID="string_123" HPOS="78" VPOS="1582" WIDTH="141" HEIGHT="30" WC="0.95" CONTENT="Museer"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_17" HPOS="93" VPOS="1621" WIDTH="887" HEIGHT="305">
+						<TextLine ID="line_29" HPOS="93" VPOS="1621" WIDTH="885" HEIGHT="37">
+							<String ID="string_124" HPOS="93" VPOS="1632" WIDTH="11" HEIGHT="19" WC="0.94" CONTENT="1"/><SP WIDTH="23" VPOS="1632" HPOS="104"/>
+							<String ID="string_125" HPOS="127" VPOS="1625" WIDTH="53" HEIGHT="27" WC="0.94" CONTENT="BD"/><SP WIDTH="20" VPOS="1625" HPOS="180"/>
+							<String ID="string_126" HPOS="200" VPOS="1624" WIDTH="130" HEIGHT="28" WC="0.95" CONTENT="anvisar"/><SP WIDTH="17" VPOS="1624" HPOS="330"/>
+							<String ID="string_127" HPOS="347" VPOS="1624" WIDTH="49" HEIGHT="27" WC="0.96" CONTENT="till"/><SP WIDTH="17" VPOS="1624" HPOS="396"/>
+							<String ID="string_128" HPOS="413" VPOS="1623" WIDTH="114" HEIGHT="35" WC="0.96" CONTENT="bidrag"/><SP WIDTH="16" VPOS="1623" HPOS="527"/>
+							<String ID="string_129" HPOS="543" VPOS="1623" WIDTH="48" HEIGHT="27" WC="0.96" CONTENT="till"/><SP WIDTH="18" VPOS="1623" HPOS="591"/>
+							<String ID="string_130" HPOS="609" VPOS="1623" WIDTH="84" HEIGHT="26" WC="0.95" CONTENT="vissa"/><SP WIDTH="17" VPOS="1623" HPOS="693"/>
+							<String ID="string_131" HPOS="710" VPOS="1630" WIDTH="125" HEIGHT="19" WC="0.96" CONTENT="museer"/><SP WIDTH="18" VPOS="1630" HPOS="835"/>
+							<String ID="string_132" HPOS="853" VPOS="1621" WIDTH="56" HEIGHT="28" WC="0.96" CONTENT="395"/><SP WIDTH="13" VPOS="1621" HPOS="909"/>
+							<String ID="string_133" HPOS="922" VPOS="1621" WIDTH="56" HEIGHT="27" WC="0.96" CONTENT="000"/>
+						</TextLine>
+						<TextLine ID="line_30" HPOS="128" VPOS="1666" WIDTH="852" HEIGHT="35">
+							<String ID="string_134" HPOS="128" VPOS="1670" WIDTH="46" HEIGHT="26" WC="0.96" CONTENT="kr."/><SP WIDTH="20" VPOS="1670" HPOS="174"/>
+							<String ID="string_135" HPOS="194" VPOS="1669" WIDTH="61" HEIGHT="27" WC="0.96" CONTENT="och"/><SP WIDTH="18" VPOS="1669" HPOS="255"/>
+							<String ID="string_136" HPOS="273" VPOS="1668" WIDTH="105" HEIGHT="27" WC="0.95" CONTENT="avslår"/><SP WIDTH="17" VPOS="1668" HPOS="378"/>
+							<String ID="string_137" HPOS="395" VPOS="1669" WIDTH="122" HEIGHT="26" WC="0.96" CONTENT="motion"/><SP WIDTH="19" VPOS="1669" HPOS="517"/>
+							<String ID="string_138" HPOS="536" VPOS="1676" WIDTH="50" HEIGHT="19" WC="0.96" CONTENT="om"/><SP WIDTH="18" VPOS="1676" HPOS="586"/>
+							<String ID="string_139" HPOS="604" VPOS="1670" WIDTH="43" HEIGHT="25" WC="0.96" CONTENT="att"/><SP WIDTH="17" VPOS="1670" HPOS="647"/>
+							<String ID="string_140" HPOS="664" VPOS="1666" WIDTH="156" HEIGHT="35" WC="0.96" CONTENT="Varbergs"/><SP WIDTH="17" VPOS="1666" HPOS="820"/>
+							<String ID="string_141" HPOS="837" VPOS="1674" WIDTH="143" HEIGHT="19" WC="0.96" CONTENT="museum"/>
+						</TextLine>
+						<TextLine ID="line_31" HPOS="129" VPOS="1711" WIDTH="851" HEIGHT="34">
+							<String ID="string_142" HPOS="129" VPOS="1715" WIDTH="65" HEIGHT="26" WC="0.96" CONTENT="tills"/><SP WIDTH="24" VPOS="1715" HPOS="194"/>
+							<String ID="string_143" HPOS="218" VPOS="1713" WIDTH="112" HEIGHT="28" WC="0.96" CONTENT="vidare"/><SP WIDTH="26" VPOS="1713" HPOS="330"/>
+							<String ID="string_144" HPOS="356" VPOS="1713" WIDTH="80" HEIGHT="27" WC="0.95" CONTENT="skall"/><SP WIDTH="24" VPOS="1713" HPOS="436"/>
+							<String ID="string_145" HPOS="460" VPOS="1721" WIDTH="76" HEIGHT="19" WC="0.95" CONTENT="vara"/><SP WIDTH="25" VPOS="1721" HPOS="536"/>
+							<String ID="string_146" HPOS="561" VPOS="1712" WIDTH="117" HEIGHT="27" WC="0.96" CONTENT="befriat"/><SP WIDTH="24" VPOS="1712" HPOS="678"/>
+							<String ID="string_147" HPOS="702" VPOS="1711" WIDTH="71" HEIGHT="27" WC="0.93" CONTENT="från"/><SP WIDTH="27" VPOS="1711" HPOS="773"/>
+							<String ID="string_148" HPOS="800" VPOS="1711" WIDTH="180" HEIGHT="34" WC="0.91" CONTENT="skyldighe-"/>
+						</TextLine>
+						<TextLine ID="line_32" HPOS="128" VPOS="1756" WIDTH="851" HEIGHT="36">
+							<String ID="string_149" HPOS="128" VPOS="1761" WIDTH="52" HEIGHT="25" WC="0.95" CONTENT="ten"/><SP WIDTH="24" VPOS="1761" HPOS="180"/>
+							<String ID="string_150" HPOS="204" VPOS="1761" WIDTH="43" HEIGHT="24" WC="0.96" CONTENT="att"/><SP WIDTH="22" VPOS="1761" HPOS="247"/>
+							<String ID="string_151" HPOS="269" VPOS="1759" WIDTH="125" HEIGHT="33" WC="0.95" CONTENT="erlägga"/><SP WIDTH="21" VPOS="1759" HPOS="394"/>
+							<String ID="string_152" HPOS="415" VPOS="1758" WIDTH="82" HEIGHT="34" WC="0.96" CONTENT="hyra"/><SP WIDTH="21" VPOS="1758" HPOS="497"/>
+							<String ID="string_153" HPOS="518" VPOS="1758" WIDTH="50" HEIGHT="26" WC="0.96" CONTENT="för"/><SP WIDTH="23" VPOS="1758" HPOS="568"/>
+							<String ID="string_154" HPOS="591" VPOS="1756" WIDTH="214" HEIGHT="35" WC="0.96" CONTENT="disponerade"/><SP WIDTH="21" VPOS="1756" HPOS="805"/>
+							<String ID="string_155" HPOS="826" VPOS="1756" WIDTH="121" HEIGHT="27" WC="0.96" CONTENT="lokaler"/><SP WIDTH="22" VPOS="1756" HPOS="947"/>
+							<String ID="string_156" HPOS="969" VPOS="1756" WIDTH="10" HEIGHT="26" WC="0.95" CONTENT="i"/>
+						</TextLine>
+						<TextLine ID="line_33" HPOS="129" VPOS="1800" WIDTH="850" HEIGHT="37">
+							<String ID="string_157" HPOS="129" VPOS="1803" WIDTH="156" HEIGHT="34" WC="0.96" CONTENT="Varbergs"/><SP WIDTH="27" VPOS="1803" HPOS="285"/>
+							<String ID="string_158" HPOS="312" VPOS="1802" WIDTH="142" HEIGHT="35" WC="0.96" CONTENT="fästning"/><SP WIDTH="25" VPOS="1802" HPOS="454"/>
+							<String ID="string_159" HPOS="479" VPOS="1804" WIDTH="80" HEIGHT="25" WC="0.96" CONTENT="samt"/><SP WIDTH="26" VPOS="1804" HPOS="559"/>
+							<String ID="string_160" HPOS="585" VPOS="1804" WIDTH="43" HEIGHT="25" WC="0.95" CONTENT="att"/><SP WIDTH="26" VPOS="1804" HPOS="628"/>
+							<String ID="string_161" HPOS="654" VPOS="1801" WIDTH="158" HEIGHT="26" WC="0.95" CONTENT="villkoren"/><SP WIDTH="26" VPOS="1801" HPOS="812"/>
+							<String ID="string_162" HPOS="838" VPOS="1800" WIDTH="50" HEIGHT="27" WC="0.90" CONTENT="för"/><SP WIDTH="26" VPOS="1800" HPOS="888"/>
+							<String ID="string_163" HPOS="914" VPOS="1800" WIDTH="65" HEIGHT="27" WC="0.90" CONTENT="kul-"/>
+						</TextLine>
+						<TextLine ID="line_34" HPOS="128" VPOS="1845" WIDTH="852" HEIGHT="35">
+							<String ID="string_164" HPOS="128" VPOS="1847" WIDTH="229" HEIGHT="28" WC="0.91" CONTENT="turhistoriska"/><SP WIDTH="26" VPOS="1847" HPOS="357"/>
+							<String ID="string_165" HPOS="383" VPOS="1855" WIDTH="124" HEIGHT="18" WC="0.96" CONTENT="museer"/><SP WIDTH="27" VPOS="1855" HPOS="507"/>
+							<String ID="string_166" HPOS="534" VPOS="1848" WIDTH="43" HEIGHT="25" WC="0.96" CONTENT="att"/><SP WIDTH="26" VPOS="1848" HPOS="577"/>
+							<String ID="string_167" HPOS="603" VPOS="1846" WIDTH="31" HEIGHT="27" WC="0.96" CONTENT="få"/><SP WIDTH="27" VPOS="1846" HPOS="634"/>
+							<String ID="string_168" HPOS="661" VPOS="1845" WIDTH="173" HEIGHT="35" WC="0.95" CONTENT="disponera"/><SP WIDTH="25" VPOS="1845" HPOS="834"/>
+							<String ID="string_169" HPOS="859" VPOS="1845" WIDTH="121" HEIGHT="27" WC="0.96" CONTENT="lokaler"/>
+						</TextLine>
+						<TextLine ID="line_35" HPOS="129" VPOS="1890" WIDTH="851" HEIGHT="36">
+							<String ID="string_170" HPOS="129" VPOS="1893" WIDTH="10" HEIGHT="26" WC="0.96" CONTENT="i"/><SP WIDTH="18" VPOS="1893" HPOS="139"/>
+							<String ID="string_171" HPOS="157" VPOS="1892" WIDTH="119" HEIGHT="34" WC="0.95" CONTENT="statligt"/><SP WIDTH="17" VPOS="1892" HPOS="276"/>
+							<String ID="string_172" HPOS="293" VPOS="1891" WIDTH="80" HEIGHT="35" WC="0.96" CONTENT="ägda"/><SP WIDTH="17" VPOS="1891" HPOS="373"/>
+							<String ID="string_173" HPOS="390" VPOS="1892" WIDTH="74" HEIGHT="27" WC="0.96" CONTENT="slott"/><SP WIDTH="18" VPOS="1892" HPOS="464"/>
+							<String ID="string_174" HPOS="482" VPOS="1891" WIDTH="60" HEIGHT="27" WC="0.96" CONTENT="och"/><SP WIDTH="18" VPOS="1891" HPOS="542"/>
+							<String ID="string_175" HPOS="560" VPOS="1890" WIDTH="177" HEIGHT="35" WC="0.96" CONTENT="fästningar"/><SP WIDTH="18" VPOS="1890" HPOS="737"/>
+							<String ID="string_176" HPOS="755" VPOS="1890" WIDTH="80" HEIGHT="27" WC="0.95" CONTENT="skall"/><SP WIDTH="17" VPOS="1890" HPOS="835"/>
+							<String ID="string_177" HPOS="852" VPOS="1890" WIDTH="128" HEIGHT="26" WC="0.96" CONTENT="utredas"/>
+						</TextLine>
+					</TextBlock>
+					<TextBlock ID="block_18" HPOS="92" VPOS="1934" WIDTH="891" HEIGHT="563">
+						<TextLine ID="line_36" HPOS="92" VPOS="1934" WIDTH="887" HEIGHT="29">
+							<String ID="string_178" HPOS="92" VPOS="1944" WIDTH="13" HEIGHT="19" WC="0.92" CONTENT="2"/><SP WIDTH="22" VPOS="1944" HPOS="105"/>
+							<String ID="string_179" HPOS="127" VPOS="1937" WIDTH="53" HEIGHT="26" WC="0.92" CONTENT="RD"/><SP WIDTH="20" VPOS="1937" HPOS="180"/>
+							<String ID="string_180" HPOS="200" VPOS="1935" WIDTH="105" HEIGHT="28" WC="0.95" CONTENT="avslår"/><SP WIDTH="16" VPOS="1935" HPOS="305"/>
+							<String ID="string_181" HPOS="321" VPOS="1935" WIDTH="122" HEIGHT="27" WC="0.95" CONTENT="motion"/><SP WIDTH="18" VPOS="1935" HPOS="443"/>
+							<String ID="string_182" HPOS="461" VPOS="1936" WIDTH="10" HEIGHT="26" WC="0.96" CONTENT="i"/><SP WIDTH="18" VPOS="1936" HPOS="471"/>
+							<String ID="string_183" HPOS="489" VPOS="1935" WIDTH="61" HEIGHT="27" WC="0.96" CONTENT="vad"/><SP WIDTH="18" VPOS="1935" HPOS="550"/>
+							<String ID="string_184" HPOS="568" VPOS="1935" WIDTH="60" HEIGHT="26" WC="0.96" CONTENT="den"/><SP WIDTH="20" VPOS="1935" HPOS="628"/>
+							<String ID="string_185" HPOS="648" VPOS="1942" WIDTH="90" HEIGHT="20" WC="0.93" CONTENT="avser"/><SP WIDTH="17" VPOS="1942" HPOS="738"/>
+							<String ID="string_186" HPOS="755" VPOS="1934" WIDTH="224" HEIGHT="27" WC="0.88" CONTENT="Dansmuseets"/>
+						</TextLine>
+						<TextLine ID="line_37" HPOS="128" VPOS="1979" WIDTH="851" HEIGHT="35">
+							<String ID="string_187" HPOS="128" VPOS="1980" WIDTH="313" HEIGHT="28" WC="0.57" CONTENT="lokalförhållanden"/><SP WIDTH="34" VPOS="1980" HPOS="441"/>
+							<String ID="string_188" HPOS="475" VPOS="1980" WIDTH="60" HEIGHT="27" WC="0.96" CONTENT="och"/><SP WIDTH="30" VPOS="1980" HPOS="535"/>
+							<String ID="string_189" HPOS="565" VPOS="1979" WIDTH="99" HEIGHT="35" WC="0.96" CONTENT="giver,"/><SP WIDTH="32" VPOS="1979" HPOS="664"/>
+							<String ID="string_190" HPOS="696" VPOS="1980" WIDTH="9" HEIGHT="26" WC="0.95" CONTENT="i"/><SP WIDTH="32" VPOS="1980" HPOS="705"/>
+							<String ID="string_191" HPOS="737" VPOS="1979" WIDTH="174" HEIGHT="34" WC="0.95" CONTENT="anledning"/><SP WIDTH="31" VPOS="1979" HPOS="911"/>
+							<String ID="string_192" HPOS="942" VPOS="1987" WIDTH="37" HEIGHT="18" WC="0.96" CONTENT="av"/>
+						</TextLine>
+						<TextLine ID="line_38" HPOS="129" VPOS="2024" WIDTH="851" HEIGHT="35">
+							<String ID="string_193" HPOS="129" VPOS="2026" WIDTH="165" HEIGHT="26" WC="0.96" CONTENT="motionen"/><SP WIDTH="22" VPOS="2026" HPOS="294"/>
+							<String ID="string_194" HPOS="316" VPOS="2026" WIDTH="10" HEIGHT="26" WC="0.96" CONTENT="i"/><SP WIDTH="21" VPOS="2026" HPOS="326"/>
+							<String ID="string_195" HPOS="347" VPOS="2025" WIDTH="62" HEIGHT="27" WC="0.96" CONTENT="vad"/><SP WIDTH="23" VPOS="2025" HPOS="409"/>
+							<String ID="string_196" HPOS="432" VPOS="2025" WIDTH="60" HEIGHT="26" WC="0.96" CONTENT="den"/><SP WIDTH="23" VPOS="2025" HPOS="492"/>
+							<String ID="string_197" HPOS="515" VPOS="2032" WIDTH="91" HEIGHT="20" WC="0.93" CONTENT="avser"/><SP WIDTH="21" VPOS="2032" HPOS="606"/>
+							<String ID="string_198" HPOS="627" VPOS="2024" WIDTH="225" HEIGHT="27" WC="0.91" CONTENT="Dansmuseets"/><SP WIDTH="21" VPOS="2024" HPOS="852"/>
+							<String ID="string_199" HPOS="873" VPOS="2032" WIDTH="107" HEIGHT="27" WC="0.92" CONTENT="perso-"/>
+						</TextLine>
+						<TextLine ID="line_39" HPOS="130" VPOS="2069" WIDTH="850" HEIGHT="34">
+							<String ID="string_200" HPOS="130" VPOS="2070" WIDTH="291" HEIGHT="31" WC="0.89" CONTENT="nalförhållanden,"/><SP WIDTH="30" VPOS="2070" HPOS="421"/>
+							<String ID="string_201" HPOS="451" VPOS="2070" WIDTH="10" HEIGHT="26" WC="0.96" CONTENT="i"/><SP WIDTH="28" VPOS="2070" HPOS="461"/>
+							<String ID="string_202" HPOS="489" VPOS="2069" WIDTH="154" HEIGHT="26" WC="0.96" CONTENT="skrivelse"/><SP WIDTH="29" VPOS="2069" HPOS="643"/>
+							<String ID="string_203" HPOS="672" VPOS="2069" WIDTH="48" HEIGHT="26" WC="0.95" CONTENT="till"/><SP WIDTH="30" VPOS="2069" HPOS="720"/>
+							<String ID="string_204" HPOS="750" VPOS="2069" WIDTH="111" HEIGHT="34" WC="0.64" CONTENT="Kungl."/><SP WIDTH="30" VPOS="2069" HPOS="861"/>
+							<String ID="string_205" HPOS="891" VPOS="2069" WIDTH="89" HEIGHT="34" WC="0.95" CONTENT="Maj:t"/>
+						</TextLine>
+						<TextLine ID="line_40" HPOS="131" VPOS="2114" WIDTH="610" HEIGHT="27">
+							<String ID="string_206" HPOS="131" VPOS="2115" WIDTH="49" HEIGHT="26" WC="0.96" CONTENT="till"/><SP WIDTH="13" VPOS="2115" HPOS="180"/>
+							<String ID="string_207" HPOS="193" VPOS="2114" WIDTH="108" HEIGHT="26" WC="0.95" CONTENT="känna"/><SP WIDTH="13" VPOS="2114" HPOS="301"/>
+							<String ID="string_208" HPOS="314" VPOS="2114" WIDTH="62" HEIGHT="27" WC="0.96" CONTENT="vad"/><SP WIDTH="15" VPOS="2114" HPOS="376"/>
+							<String ID="string_209" HPOS="391" VPOS="2114" WIDTH="229" HEIGHT="27" WC="0.96" CONTENT="statsutskottet"/><SP WIDTH="15" VPOS="2114" HPOS="620"/>
+							<String ID="string_210" HPOS="635" VPOS="2114" WIDTH="106" HEIGHT="27" WC="0.95" CONTENT="anfört"/>
+						</TextLine>
+						<TextLine ID="line_41" HPOS="130" VPOS="2157" WIDTH="851" HEIGHT="35">
+							<String ID="string_211" HPOS="130" VPOS="2159" WIDTH="37" HEIGHT="27" WC="0.96" CONTENT="Se"/><SP WIDTH="35" VPOS="2159" HPOS="167"/>
+							<String ID="string_212" HPOS="202" VPOS="2160" WIDTH="78" HEIGHT="25" WC="0.96" CONTENT="även"/><SP WIDTH="33" VPOS="2160" HPOS="280"/>
+							<String ID="string_213" HPOS="313" VPOS="2157" WIDTH="249" HEIGHT="32" WC="0.95" CONTENT="Armémuseum,"/><SP WIDTH="32" VPOS="2157" HPOS="562"/>
+							<String ID="string_214" HPOS="594" VPOS="2157" WIDTH="226" HEIGHT="35" WC="0.0" CONTENT="Etnografiska"/><SP WIDTH="32" VPOS="2157" HPOS="820"/>
+							<String ID="string_215" HPOS="852" VPOS="2159" WIDTH="129" HEIGHT="31" WC="0.95" CONTENT="museet,"/>
+						</TextLine>
+						<TextLine ID="line_42" HPOS="129" VPOS="2202" WIDTH="852" HEIGHT="30">
+							<String ID="string_216" HPOS="129" VPOS="2202" WIDTH="292" HEIGHT="27" WC="0.95" CONTENT="Kulturhistoriska"/><SP WIDTH="15" VPOS="2202" HPOS="421"/>
+							<String ID="string_217" HPOS="436" VPOS="2205" WIDTH="121" HEIGHT="24" WC="0.95" CONTENT="museet"/><SP WIDTH="16" VPOS="2205" HPOS="557"/>
+							<String ID="string_218" HPOS="573" VPOS="2203" WIDTH="10" HEIGHT="26" WC="0.94" CONTENT="i"/><SP WIDTH="15" VPOS="2203" HPOS="583"/>
+							<String ID="string_219" HPOS="598" VPOS="2202" WIDTH="101" HEIGHT="30" WC="0.93" CONTENT="Lund,"/><SP WIDTH="17" VPOS="2202" HPOS="699"/>
+							<String ID="string_220" HPOS="716" VPOS="2202" WIDTH="265" HEIGHT="27" WC="0.90" CONTENT="Livrustkamma-"/>
+						</TextLine>
+						<TextLine ID="line_43" HPOS="130" VPOS="2246" WIDTH="851" HEIGHT="32">
+							<String ID="string_221" HPOS="130" VPOS="2255" WIDTH="66" HEIGHT="23" WC="0.93" CONTENT="ren,"/><SP WIDTH="16" VPOS="2255" HPOS="196"/>
+							<String ID="string_222" HPOS="212" VPOS="2246" WIDTH="226" HEIGHT="28" WC="0.90" CONTENT="Marinmuseet"/><SP WIDTH="16" VPOS="2246" HPOS="438"/>
+							<String ID="string_223" HPOS="454" VPOS="2247" WIDTH="60" HEIGHT="27" WC="0.93" CONTENT="och"/><SP WIDTH="15" VPOS="2247" HPOS="514"/>
+							<String ID="string_224" HPOS="529" VPOS="2246" WIDTH="305" HEIGHT="27" WC="0.91" CONTENT="modellkammaren"/><SP WIDTH="18" VPOS="2246" HPOS="834"/>
+							<String ID="string_225" HPOS="852" VPOS="2246" WIDTH="9" HEIGHT="26" WC="0.91" CONTENT="i"/><SP WIDTH="15" VPOS="2246" HPOS="861"/>
+							<String ID="string_226" HPOS="876" VPOS="2246" WIDTH="105" HEIGHT="27" WC="0.89" CONTENT="Karls-"/>
+						</TextLine>
+						<TextLine ID="line_44" HPOS="129" VPOS="2291" WIDTH="853" HEIGHT="34">
+							<String ID="string_227" HPOS="129" VPOS="2292" WIDTH="112" HEIGHT="33" WC="0.96" CONTENT="krona,"/><SP WIDTH="22" VPOS="2292" HPOS="241"/>
+							<String ID="string_228" HPOS="263" VPOS="2291" WIDTH="314" HEIGHT="32" WC="0.95" CONTENT="Medelhavsmuseet,"/><SP WIDTH="21" VPOS="2291" HPOS="577"/>
+							<String ID="string_229" HPOS="598" VPOS="2291" WIDTH="304" HEIGHT="31" WC="0.79" CONTENT="Nationalmuseum,"/><SP WIDTH="22" VPOS="2291" HPOS="902"/>
+							<String ID="string_230" HPOS="924" VPOS="2292" WIDTH="58" HEIGHT="26" WC="0.90" CONTENT="Na-"/>
+						</TextLine>
+						<TextLine ID="line_45" HPOS="132" VPOS="2335" WIDTH="850" HEIGHT="32">
+							<String ID="string_231" HPOS="132" VPOS="2336" WIDTH="227" HEIGHT="27" WC="0.91" CONTENT="turhistoriska"/><SP WIDTH="44" VPOS="2336" HPOS="359"/>
+							<String ID="string_232" HPOS="403" VPOS="2335" WIDTH="199" HEIGHT="32" WC="0.88" CONTENT="riksmuseet,"/><SP WIDTH="45" VPOS="2335" HPOS="602"/>
+							<String ID="string_233" HPOS="647" VPOS="2335" WIDTH="160" HEIGHT="28" WC="0.95" CONTENT="Nordiska"/><SP WIDTH="45" VPOS="2335" HPOS="807"/>
+							<String ID="string_234" HPOS="852" VPOS="2337" WIDTH="130" HEIGHT="30" WC="0.95" CONTENT="museet,"/>
+						</TextLine>
+						<TextLine ID="line_46" HPOS="131" VPOS="2380" WIDTH="852" HEIGHT="28">
+							<String ID="string_235" HPOS="131" VPOS="2380" WIDTH="400" HEIGHT="28" WC="0.90" CONTENT="Riksantikvarieämbetet"/><SP WIDTH="33" VPOS="2380" HPOS="531"/>
+							<String ID="string_236" HPOS="564" VPOS="2381" WIDTH="60" HEIGHT="27" WC="0.96" CONTENT="och"/><SP WIDTH="33" VPOS="2381" HPOS="624"/>
+							<String ID="string_237" HPOS="657" VPOS="2381" WIDTH="119" HEIGHT="26" WC="0.95" CONTENT="statens"/><SP WIDTH="33" VPOS="2381" HPOS="776"/>
+							<String ID="string_238" HPOS="809" VPOS="2380" WIDTH="174" HEIGHT="28" WC="0.95" CONTENT="historiska"/>
+						</TextLine>
+						<TextLine ID="line_47" HPOS="130" VPOS="2424" WIDTH="853" HEIGHT="36">
+							<String ID="string_239" HPOS="130" VPOS="2433" WIDTH="153" HEIGHT="24" WC="0.96" CONTENT="museum,"/><SP WIDTH="23" VPOS="2433" HPOS="283"/>
+							<String ID="string_240" HPOS="306" VPOS="2424" WIDTH="230" HEIGHT="36" WC="0.96" CONTENT="Sjöhistoriska"/><SP WIDTH="23" VPOS="2424" HPOS="536"/>
+							<String ID="string_241" HPOS="559" VPOS="2432" WIDTH="153" HEIGHT="24" WC="0.96" CONTENT="museum,"/><SP WIDTH="26" VPOS="2432" HPOS="712"/>
+							<String ID="string_242" HPOS="738" VPOS="2424" WIDTH="158" HEIGHT="29" WC="0.93" CONTENT="Tekniska"/><SP WIDTH="23" VPOS="2424" HPOS="896"/>
+							<String ID="string_243" HPOS="919" VPOS="2434" WIDTH="64" HEIGHT="18" WC="0.91" CONTENT="mu-"/>
+						</TextLine>
+						<TextLine ID="line_48" HPOS="131" VPOS="2472" WIDTH="66" HEIGHT="25">
+							<String ID="string_244" HPOS="131" VPOS="2472" WIDTH="66" HEIGHT="25" WC="0.91" CONTENT="seet"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_2" HPOS="52" VPOS="255" WIDTH="4" HEIGHT="489"></GraphicalElement >
+				<GraphicalElement ID="cblock_3" HPOS="53" VPOS="879" WIDTH="3" HEIGHT="343"></GraphicalElement >
+				<GraphicalElement ID="cblock_4" HPOS="53" VPOS="1691" WIDTH="4" HEIGHT="304"></GraphicalElement >
+				<ComposedBlock ID="cblock_5" HPOS="55" VPOS="2555" WIDTH="157" HEIGHT="23">
+					<TextBlock ID="block_19" HPOS="55" VPOS="2555" WIDTH="157" HEIGHT="23">
+						<TextLine ID="line_49" HPOS="55" VPOS="2555" WIDTH="157" HEIGHT="23">
+							<String ID="string_245" HPOS="55" VPOS="2555" WIDTH="157" HEIGHT="23" WC="0.84" CONTENT="7—680213"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_6" HPOS="985" VPOS="434" WIDTH="4" HEIGHT="690"></GraphicalElement >
+				<GraphicalElement ID="cblock_7" HPOS="985" VPOS="1387" WIDTH="5" HEIGHT="1091"></GraphicalElement >
+				<ComposedBlock ID="cblock_8" HPOS="1002" VPOS="265" WIDTH="214" HEIGHT="24">
+					<TextBlock ID="block_20" HPOS="1002" VPOS="265" WIDTH="214" HEIGHT="24">
+						<TextLine ID="line_50" HPOS="1002" VPOS="265" WIDTH="214" HEIGHT="24">
+							<String ID="string_246" HPOS="1002" VPOS="265" WIDTH="66" HEIGHT="24" WC="0.94" CONTENT="Prop."/><SP WIDTH="15" VPOS="265" HPOS="1068"/>
+							<String ID="string_247" HPOS="1083" VPOS="261" WIDTH="11" HEIGHT="34" WC="0.96" CONTENT="|"/><SP WIDTH="10" VPOS="261" HPOS="1094"/>
+							<String ID="string_248" HPOS="1104" VPOS="265" WIDTH="112" HEIGHT="20" WC="0.96" CONTENT="Motioner"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_9" HPOS="991" VPOS="300" WIDTH="229" HEIGHT="54">
+					<TextBlock ID="block_21" HPOS="991" VPOS="300" WIDTH="229" HEIGHT="54">
+						<TextLine ID="line_51" HPOS="991" VPOS="300" WIDTH="229" HEIGHT="54">
+							<String ID="string_249" HPOS="991" VPOS="300" WIDTH="86" HEIGHT="52" WC="0.19" CONTENT="NG"/><SP WIDTH="26" VPOS="300" HPOS="1077"/>
+							<String ID="string_250" HPOS="1103" VPOS="319" WIDTH="41" HEIGHT="20" WC="0.67" CONTENT="FE"/><SP WIDTH="13" VPOS="319" HPOS="1144"/>
+							<String ID="string_251" HPOS="1157" VPOS="301" WIDTH="3" HEIGHT="53" WC="0.86" CONTENT="|"/><SP WIDTH="16" VPOS="301" HPOS="1160"/>
+							<String ID="string_252" HPOS="1176" VPOS="319" WIDTH="44" HEIGHT="20" WC="0.87" CONTENT="AK"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_10" HPOS="1081" VPOS="259" WIDTH="4" HEIGHT="383"></GraphicalElement >
+				<GraphicalElement ID="cblock_11" HPOS="1156" VPOS="912" WIDTH="4" HEIGHT="716"></GraphicalElement >
+				<ComposedBlock ID="cblock_12" HPOS="1004" VPOS="1625" WIDTH="224" HEIGHT="71">
+					<TextBlock ID="block_22" HPOS="1004" VPOS="1625" WIDTH="224" HEIGHT="71">
+						<TextLine ID="line_52" HPOS="1008" VPOS="1625" WIDTH="220" HEIGHT="27">
+							<String ID="string_253" HPOS="1008" VPOS="1625" WIDTH="69" HEIGHT="27" WC="0.77" CONTENT="1:10)"/><SP WIDTH="29" VPOS="1625" HPOS="1077"/>
+							<String ID="string_254" HPOS="1106" VPOS="1641" WIDTH="34" HEIGHT="3" WC="0.84" CONTENT="—"/><SP WIDTH="15" VPOS="1641" HPOS="1140"/>
+							<String ID="string_255" HPOS="1155" VPOS="1621" WIDTH="14" HEIGHT="44" WC="0.82" CONTENT="|"/><SP WIDTH="21" VPOS="1621" HPOS="1169"/>
+							<String ID="string_256" HPOS="1190" VPOS="1626" WIDTH="38" HEIGHT="25" WC="0.95" CONTENT="22"/>
+						</TextLine>
+						<TextLine ID="line_53" HPOS="1004" VPOS="1677" WIDTH="64" HEIGHT="19">
+							<String ID="string_257" HPOS="1004" VPOS="1678" WIDTH="18" HEIGHT="18" WC="0.92" CONTENT="B"/><SP WIDTH="17" VPOS="1678" HPOS="1022"/>
+							<String ID="string_258" HPOS="1039" VPOS="1677" WIDTH="29" HEIGHT="19" WC="0.94" CONTENT="55"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_13" HPOS="1080" VPOS="1193" WIDTH="6" HEIGHT="520"></GraphicalElement >
+				<ComposedBlock ID="cblock_14" HPOS="1021" VPOS="1939" WIDTH="207" HEIGHT="25">
+					<TextBlock ID="block_23" HPOS="1021" VPOS="1939" WIDTH="207" HEIGHT="25">
+						<TextLine ID="line_54" HPOS="1021" VPOS="1939" WIDTH="207" HEIGHT="25">
+							<String ID="string_259" HPOS="1021" VPOS="1954" WIDTH="27" HEIGHT="3" WC="0.85" CONTENT="—"/><SP WIDTH="26" VPOS="1954" HPOS="1048"/>
+							<String ID="string_260" HPOS="1074" VPOS="1935" WIDTH="20" HEIGHT="42" WC="0.91" CONTENT="|"/><SP WIDTH="15" VPOS="1935" HPOS="1094"/>
+							<String ID="string_261" HPOS="1109" VPOS="1954" WIDTH="28" HEIGHT="3" WC="0.90" CONTENT="—"/><SP WIDTH="31" VPOS="1954" HPOS="1137"/>
+							<String ID="string_262" HPOS="1168" VPOS="1939" WIDTH="60" HEIGHT="25" WC="0.59" CONTENT="1526"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_15" HPOS="1231" VPOS="256" WIDTH="5" HEIGHT="97"></GraphicalElement >
+				<GraphicalElement ID="cblock_16" HPOS="1231" VPOS="1236" WIDTH="4" HEIGHT="316"></GraphicalElement >
+				<ComposedBlock ID="cblock_17" HPOS="1742" VPOS="169" WIDTH="60" HEIGHT="29">
+					<TextBlock ID="block_24" HPOS="1742" VPOS="169" WIDTH="60" HEIGHT="29">
+						<TextLine ID="line_55" HPOS="1742" VPOS="169" WIDTH="60" HEIGHT="29">
+							<String ID="string_263" HPOS="1742" VPOS="169" WIDTH="60" HEIGHT="29" WC="0.72" CONTENT="1983"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_18" HPOS="1348" VPOS="294" WIDTH="352" HEIGHT="4"></GraphicalElement >
+				<GraphicalElement ID="cblock_19" HPOS="1381" VPOS="301" WIDTH="5" HEIGHT="483"></GraphicalElement >
+				<GraphicalElement ID="cblock_20" HPOS="1456" VPOS="257" WIDTH="4" HEIGHT="97"></GraphicalElement >
+				<GraphicalElement ID="cblock_21" HPOS="1531" VPOS="256" WIDTH="5" HEIGHT="98"></GraphicalElement >
+				<GraphicalElement ID="cblock_22" HPOS="1532" VPOS="364" WIDTH="3" HEIGHT="489"></GraphicalElement >
+				<GraphicalElement ID="cblock_23" HPOS="1665" VPOS="458" WIDTH="4" HEIGHT="422"></GraphicalElement >
+				<GraphicalElement ID="cblock_24" HPOS="1664" VPOS="1211" WIDTH="6" HEIGHT="551"></GraphicalElement >
+				<ComposedBlock ID="cblock_25" HPOS="1247" VPOS="265" WIDTH="531" HEIGHT="1701">
+					<TextBlock ID="block_25" HPOS="1247" VPOS="265" WIDTH="531" HEIGHT="1701">
+						<TextLine ID="line_56" HPOS="1297" VPOS="265" WIDTH="432" HEIGHT="47">
+							<String ID="string_264" HPOS="1297" VPOS="265" WIDTH="97" HEIGHT="21" WC="0.96" CONTENT="Utskott"/><SP WIDTH="75" VPOS="265" HPOS="1394"/>
+							<String ID="string_265" HPOS="1469" VPOS="265" WIDTH="59" HEIGHT="47" WC="0.0" CONTENT="Skriz"/><SP WIDTH="84" VPOS="265" HPOS="1528"/>
+							<String ID="string_266" HPOS="1612" VPOS="265" WIDTH="117" HEIGHT="20" WC="0.92" CONTENT="Protokoll"/>
+						</TextLine>
+						<TextLine ID="line_57" HPOS="1247" VPOS="298" WIDTH="508" HEIGHT="56">
+							<String ID="string_267" HPOS="1247" VPOS="318" WIDTH="46" HEIGHT="21" WC="0.49" CONTENT="Sml"/><SP WIDTH="15" VPOS="318" HPOS="1293"/>
+							<String ID="string_268" HPOS="1308" VPOS="300" WIDTH="3" HEIGHT="54" WC="0.87" CONTENT="|"/><SP WIDTH="8" VPOS="300" HPOS="1311"/>
+							<String ID="string_269" HPOS="1319" VPOS="300" WIDTH="59" HEIGHT="54" WC="0.77" CONTENT="Avd.|"/><SP WIDTH="12" VPOS="300" HPOS="1378"/>
+							<String ID="string_270" HPOS="1390" VPOS="301" WIDTH="62" HEIGHT="48" WC="0.43" CONTENT="sag]"/><SP WIDTH="23" VPOS="301" HPOS="1452"/>
+							<String ID="string_271" HPOS="1475" VPOS="298" WIDTH="45" HEIGHT="42" WC="0.86" CONTENT="ser"/><SP WIDTH="15" VPOS="298" HPOS="1520"/>
+							<String ID="string_272" HPOS="1535" VPOS="294" WIDTH="20" HEIGHT="64" WC="0.91" CONTENT="|"/><SP WIDTH="24" VPOS="294" HPOS="1555"/>
+							<String ID="string_273" HPOS="1579" VPOS="319" WIDTH="42" HEIGHT="21" WC="0.91" CONTENT="FE"/><SP WIDTH="44" VPOS="319" HPOS="1621"/>
+							<String ID="string_274" HPOS="1665" VPOS="301" WIDTH="3" HEIGHT="52" WC="0.91" CONTENT="|"/><SP WIDTH="44" VPOS="301" HPOS="1668"/>
+							<String ID="string_275" HPOS="1712" VPOS="319" WIDTH="43" HEIGHT="21" WC="0.93" CONTENT="AK"/>
+						</TextLine>
+						<TextLine ID="line_58" HPOS="1285" VPOS="1626" WIDTH="491" HEIGHT="27">
+							<String ID="string_276" HPOS="1285" VPOS="1626" WIDTH="17" HEIGHT="26" WC="0.44" CONTENT="61"/><SP WIDTH="29" VPOS="1626" HPOS="1302"/>
+							<String ID="string_277" HPOS="1331" VPOS="1641" WIDTH="35" HEIGHT="3" WC="0.82" CONTENT="—"/><SP WIDTH="10" VPOS="1641" HPOS="1366"/>
+							<String ID="string_278" HPOS="1376" VPOS="1622" WIDTH="18" HEIGHT="40" WC="0.92" CONTENT="|"/><SP WIDTH="20" VPOS="1622" HPOS="1394"/>
+							<String ID="string_279" HPOS="1414" VPOS="1626" WIDTH="211" HEIGHT="27" WC="0.30" CONTENT="521150120:85"/><SP WIDTH="50" VPOS="1626" HPOS="1625"/>
+							<String ID="string_280" HPOS="1675" VPOS="1626" WIDTH="101" HEIGHT="27" WC="0.53" CONTENT="120:102"/>
+						</TextLine>
+						<TextLine ID="line_59" HPOS="1424" VPOS="1678" WIDTH="29" HEIGHT="18">
+							<String ID="string_281" HPOS="1424" VPOS="1678" WIDTH="29" HEIGHT="18" WC="0.96" CONTENT="14"/>
+						</TextLine>
+						<TextLine ID="line_60" HPOS="1286" VPOS="1939" WIDTH="492" HEIGHT="27">
+							<String ID="string_282" HPOS="1286" VPOS="1939" WIDTH="17" HEIGHT="26" WC="0.64" CONTENT="6|"/><SP WIDTH="32" VPOS="1939" HPOS="1303"/>
+							<String ID="string_283" HPOS="1335" VPOS="1955" WIDTH="27" HEIGHT="2" WC="0.90" CONTENT="—"/><SP WIDTH="31" VPOS="1955" HPOS="1362"/>
+							<String ID="string_284" HPOS="1393" VPOS="1939" WIDTH="234" HEIGHT="27" WC="0.0" CONTENT="[17213571/47:16"/><SP WIDTH="49" VPOS="1939" HPOS="1627"/>
+							<String ID="string_285" HPOS="1676" VPOS="1940" WIDTH="102" HEIGHT="26" WC="0.37" CONTENT="1|47:33d"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_26" HPOS="1381" VPOS="925" WIDTH="6" HEIGHT="1251"></GraphicalElement >
+				<GraphicalElement ID="cblock_27" HPOS="1533" VPOS="1601" WIDTH="3" HEIGHT="502"></GraphicalElement >
+				<GraphicalElement ID="cblock_28" HPOS="1533" VPOS="1601" WIDTH="5" HEIGHT="804"></GraphicalElement >
+				<ComposedBlock ID="cblock_29" HPOS="1798" VPOS="257" WIDTH="3" HEIGHT="49">
+					<TextBlock ID="block_26" HPOS="1798" VPOS="257" WIDTH="3" HEIGHT="49">
+						<TextLine ID="line_61" HPOS="1798" VPOS="257" WIDTH="3" HEIGHT="49">
+							<String ID="string_286" HPOS="1798" VPOS="257" WIDTH="3" HEIGHT="49" WC="0.77" CONTENT="|"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_30" HPOS="1797" VPOS="307" WIDTH="5" HEIGHT="100"></GraphicalElement >
+				<GraphicalElement ID="cblock_31" HPOS="1798" VPOS="933" WIDTH="6" HEIGHT="1536"></GraphicalElement >
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

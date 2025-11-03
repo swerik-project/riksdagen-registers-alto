@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_zhagi7cp_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1917" HEIGHT="2871" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1917" HEIGHT="2871">
+				<Illustration ID="cblock_0" HPOS="0" VPOS="2384" WIDTH="0" HEIGHT="36"></Illustration>
+				<Illustration ID="cblock_1" HPOS="0" VPOS="2517" WIDTH="0" HEIGHT="76"></Illustration>
+				<Illustration ID="cblock_2" HPOS="0" VPOS="2229" WIDTH="0" HEIGHT="98"></Illustration>
+				<Illustration ID="cblock_3" HPOS="0" VPOS="1197" WIDTH="0" HEIGHT="20"></Illustration>
+				<Illustration ID="cblock_4" HPOS="0" VPOS="1300" WIDTH="0" HEIGHT="829"></Illustration>
+				<Illustration ID="cblock_5" HPOS="0" VPOS="2833" WIDTH="0" HEIGHT="38"></Illustration>
+				<Illustration ID="cblock_6" HPOS="0" VPOS="1685" WIDTH="0" HEIGHT="307"></Illustration>
+				<Illustration ID="cblock_7" HPOS="0" VPOS="1102" WIDTH="0" HEIGHT="10"></Illustration>
+				<Illustration ID="cblock_8" HPOS="0" VPOS="1769" WIDTH="0" HEIGHT="33"></Illustration>
+				<Illustration ID="cblock_9" HPOS="0" VPOS="1660" WIDTH="0" HEIGHT="41"></Illustration>
+				<Illustration ID="cblock_10" HPOS="0" VPOS="1598" WIDTH="0" HEIGHT="14"></Illustration>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

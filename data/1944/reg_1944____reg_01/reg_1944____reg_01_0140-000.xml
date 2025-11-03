@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_u37voq_0_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1886" HEIGHT="2816" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1886" HEIGHT="2816">
+				<ComposedBlock ID="cblock_0" HPOS="1007" VPOS="1033" WIDTH="77" HEIGHT="8">
+					<TextBlock ID="block_0" HPOS="1007" VPOS="1033" WIDTH="77" HEIGHT="8">
+						<TextLine ID="line_0" HPOS="1007" VPOS="1033" WIDTH="77" HEIGHT="8">
+							<String ID="string_0" HPOS="1007" VPOS="1033" WIDTH="77" HEIGHT="8" WC="0.0" CONTENT="rv"/><SP WIDTH="-11" VPOS="1033" HPOS="1084"/>
+							<String ID="string_1" HPOS="1073" VPOS="1020" WIDTH="14" HEIGHT="28" WC="0.32" CONTENT="a"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_1" HPOS="903" VPOS="1663" WIDTH="176" HEIGHT="9">
+					<TextBlock ID="block_1" HPOS="903" VPOS="1663" WIDTH="176" HEIGHT="9">
+						<TextLine ID="line_1" HPOS="903" VPOS="1663" WIDTH="176" HEIGHT="9">
+							<String ID="string_2" HPOS="903" VPOS="1663" WIDTH="94" HEIGHT="9" WC="0.11" CONTENT="IX"/><SP WIDTH="43" VPOS="1663" HPOS="997"/>
+							<String ID="string_3" HPOS="1040" VPOS="1665" WIDTH="39" HEIGHT="6" WC="0.11" CONTENT="en"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_2" HPOS="14" VPOS="2442" WIDTH="66" HEIGHT="33">
+					<TextBlock ID="block_2" HPOS="14" VPOS="2439" WIDTH="66" HEIGHT="36">
+						<TextLine ID="line_2" HPOS="14" VPOS="2442" WIDTH="66" HEIGHT="33">
+							<String ID="string_4" HPOS="14" VPOS="2439" WIDTH="66" HEIGHT="36" WC="0.24" CONTENT="ES"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

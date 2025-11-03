@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_kk77zjr0_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="2228" HEIGHT="2614" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="2228" HEIGHT="2614">
+				<Illustration ID="cblock_0" HPOS="988" VPOS="1713" WIDTH="193" HEIGHT="250"></Illustration>
+				<ComposedBlock ID="cblock_1" HPOS="1034" VPOS="1735" WIDTH="350" HEIGHT="130">
+					<TextBlock ID="block_0" HPOS="1034" VPOS="1735" WIDTH="350" HEIGHT="130">
+						<TextLine ID="line_0" HPOS="1053" VPOS="1735" WIDTH="331" HEIGHT="74">
+							<String ID="string_0" HPOS="1053" VPOS="1735" WIDTH="115" HEIGHT="74" WC="0.62" CONTENT="er"/><SP WIDTH="20" VPOS="1735" HPOS="1168"/>
+							<String ID="string_1" HPOS="1188" VPOS="1737" WIDTH="196" HEIGHT="70" WC="0.2" CONTENT="Lokala"/>
+						</TextLine>
+						<TextLine ID="line_1" HPOS="1034" VPOS="1791" WIDTH="271" HEIGHT="74">
+							<String ID="string_2" HPOS="1034" VPOS="1791" WIDTH="30" HEIGHT="68" WC="0.48" CONTENT="»"/><SP WIDTH="62" VPOS="1791" HPOS="1064"/>
+							<String ID="string_3" HPOS="1126" VPOS="1816" WIDTH="179" HEIGHT="49" WC="0.96" CONTENT="Bibliotek"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

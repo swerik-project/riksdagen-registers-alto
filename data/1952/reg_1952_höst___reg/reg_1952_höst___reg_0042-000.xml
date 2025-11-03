@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_f24pao_e_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1880" HEIGHT="2786" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1880" HEIGHT="2786">
+				<Illustration ID="cblock_0" HPOS="14" VPOS="1356" WIDTH="35" HEIGHT="34"></Illustration>
+				<Illustration ID="cblock_1" HPOS="14" VPOS="1839" WIDTH="66" HEIGHT="149"></Illustration>
+				<Illustration ID="cblock_2" HPOS="99" VPOS="2168" WIDTH="47" HEIGHT="32"></Illustration>
+				<Illustration ID="cblock_3" HPOS="43" VPOS="2285" WIDTH="1818" HEIGHT="501"></Illustration>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

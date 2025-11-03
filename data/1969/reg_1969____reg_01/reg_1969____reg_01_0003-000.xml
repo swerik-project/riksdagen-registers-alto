@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_ukx6x6kr_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1894" HEIGHT="2810" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1894" HEIGHT="2810">
+				<ComposedBlock ID="cblock_0" HPOS="168" VPOS="505" WIDTH="1485" HEIGHT="121">
+					<TextBlock ID="block_0" HPOS="168" VPOS="505" WIDTH="1485" HEIGHT="121">
+						<TextLine ID="line_0" HPOS="168" VPOS="505" WIDTH="1485" HEIGHT="121">
+							<String ID="string_0" HPOS="168" VPOS="505" WIDTH="1485" HEIGHT="121" WC="0.91" CONTENT="RIKSDAGSREGISTER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_1" HPOS="595" VPOS="878" WIDTH="638" HEIGHT="58">
+					<TextBlock ID="block_1" HPOS="595" VPOS="878" WIDTH="638" HEIGHT="58">
+						<TextLine ID="line_1" HPOS="595" VPOS="878" WIDTH="638" HEIGHT="58">
+							<String ID="string_1" HPOS="595" VPOS="880" WIDTH="431" HEIGHT="56" WC="0.61" CONTENT="RIKSDAGEN"/><SP WIDTH="51" VPOS="880" HPOS="1026"/>
+							<String ID="string_2" HPOS="1077" VPOS="878" WIDTH="156" HEIGHT="54" WC="0.96" CONTENT="1969"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_2" HPOS="695" VPOS="1007" WIDTH="436" HEIGHT="43">
+					<TextBlock ID="block_2" HPOS="695" VPOS="1007" WIDTH="436" HEIGHT="43">
+						<TextLine ID="line_2" HPOS="695" VPOS="1007" WIDTH="436" HEIGHT="43">
+							<String ID="string_3" HPOS="695" VPOS="1007" WIDTH="436" HEIGHT="43" WC="0.91" CONTENT="VÅRSESSIONEN"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_3" HPOS="703" VPOS="1281" WIDTH="424" HEIGHT="73">
+					<TextBlock ID="block_3" HPOS="703" VPOS="1281" WIDTH="424" HEIGHT="73">
+						<TextLine ID="line_3" HPOS="703" VPOS="1281" WIDTH="424" HEIGHT="73">
+							<String ID="string_4" HPOS="703" VPOS="1281" WIDTH="424" HEIGHT="73" WC="0.89" CONTENT="LIGGARE"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_4" HPOS="276" VPOS="2440" WIDTH="1304" HEIGHT="53">
+					<TextBlock ID="block_4" HPOS="276" VPOS="2440" WIDTH="1304" HEIGHT="53">
+						<TextLine ID="line_4" HPOS="276" VPOS="2440" WIDTH="1304" HEIGHT="53">
+							<String ID="string_5" HPOS="276" VPOS="2458" WIDTH="298" HEIGHT="35" WC="0.91" CONTENT="UTARBETAT"/><SP WIDTH="25" VPOS="2458" HPOS="574"/>
+							<String ID="string_6" HPOS="599" VPOS="2457" WIDTH="60" HEIGHT="32" WC="0.96" CONTENT="AV"/><SP WIDTH="24" VPOS="2457" HPOS="659"/>
+							<String ID="string_7" HPOS="683" VPOS="2453" WIDTH="329" HEIGHT="36" WC="0.93" CONTENT="RIKSDAGENS"/><SP WIDTH="25" VPOS="2453" HPOS="1012"/>
+							<String ID="string_8" HPOS="1037" VPOS="2440" WIDTH="543" HEIGHT="44" WC="0.90" CONTENT="UPPLYSNINGSTJÄNST"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

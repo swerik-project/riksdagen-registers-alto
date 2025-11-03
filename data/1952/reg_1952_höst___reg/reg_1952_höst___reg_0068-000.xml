@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_21stisuk_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1878" HEIGHT="2790" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1878" HEIGHT="2790">
+				<ComposedBlock ID="cblock_0" HPOS="584" VPOS="853" WIDTH="18" HEIGHT="34">
+					<TextBlock ID="block_0" HPOS="584" VPOS="853" WIDTH="18" HEIGHT="34">
+						<TextLine ID="line_0" HPOS="584" VPOS="853" WIDTH="18" HEIGHT="34">
+							<String ID="string_0" HPOS="584" VPOS="853" WIDTH="18" HEIGHT="34" WC="0.47" CONTENT="an"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_1" HPOS="721" VPOS="1250" WIDTH="10" HEIGHT="20">
+					<TextBlock ID="block_1" HPOS="721" VPOS="1250" WIDTH="10" HEIGHT="20">
+						<TextLine ID="line_1" HPOS="721" VPOS="1250" WIDTH="10" HEIGHT="20">
+							<String ID="string_1" HPOS="721" VPOS="1250" WIDTH="10" HEIGHT="20" WC="0.22" CONTENT="Li"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<Illustration ID="cblock_2" HPOS="0" VPOS="1253" WIDTH="75" HEIGHT="293"></Illustration>
+				<Illustration ID="cblock_3" HPOS="7" VPOS="1933" WIDTH="77" HEIGHT="305"></Illustration>
+				<Illustration ID="cblock_4" HPOS="382" VPOS="2384" WIDTH="1466" HEIGHT="406"></Illustration>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

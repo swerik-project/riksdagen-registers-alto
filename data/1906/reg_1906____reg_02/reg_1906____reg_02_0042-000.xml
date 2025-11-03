@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_2ve3kjb3_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="2217" HEIGHT="2665" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="2217" HEIGHT="2665">
+				<Illustration ID="cblock_0" HPOS="0" VPOS="0" WIDTH="2050" HEIGHT="324"></Illustration>
+				<Illustration ID="cblock_1" HPOS="0" VPOS="535" WIDTH="18" HEIGHT="38"></Illustration>
+				<Illustration ID="cblock_2" HPOS="0" VPOS="615" WIDTH="17" HEIGHT="27"></Illustration>
+				<Illustration ID="cblock_3" HPOS="0" VPOS="678" WIDTH="32" HEIGHT="75"></Illustration>
+				<Illustration ID="cblock_4" HPOS="0" VPOS="796" WIDTH="13" HEIGHT="36"></Illustration>
+				<Illustration ID="cblock_5" HPOS="0" VPOS="868" WIDTH="15" HEIGHT="35"></Illustration>
+				<ComposedBlock ID="cblock_6" HPOS="2" VPOS="920" WIDTH="6" HEIGHT="40">
+					<TextBlock ID="block_0" HPOS="2" VPOS="920" WIDTH="6" HEIGHT="40">
+						<TextLine ID="line_0" HPOS="3" VPOS="920" WIDTH="5" HEIGHT="10">
+							<String ID="string_0" HPOS="3" VPOS="920" WIDTH="5" HEIGHT="10" WC="0.0" CONTENT="v"/>
+						</TextLine>
+						<TextLine ID="line_1" HPOS="3" VPOS="936" WIDTH="4" HEIGHT="7">
+							<String ID="string_1" HPOS="3" VPOS="936" WIDTH="4" HEIGHT="7" WC="0.0" CONTENT="V"/>
+						</TextLine>
+						<TextLine ID="line_2" HPOS="2" VPOS="947" WIDTH="6" HEIGHT="13">
+							<String ID="string_2" HPOS="2" VPOS="947" WIDTH="6" HEIGHT="13" WC="0.0" CONTENT="EH"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<Illustration ID="cblock_7" HPOS="0" VPOS="1064" WIDTH="19" HEIGHT="45"></Illustration>
+				<Illustration ID="cblock_8" HPOS="10" VPOS="1169" WIDTH="10" HEIGHT="11"></Illustration>
+				<Illustration ID="cblock_9" HPOS="0" VPOS="1206" WIDTH="35" HEIGHT="41"></Illustration>
+				<Illustration ID="cblock_10" HPOS="0" VPOS="2366" WIDTH="2216" HEIGHT="294"></Illustration>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

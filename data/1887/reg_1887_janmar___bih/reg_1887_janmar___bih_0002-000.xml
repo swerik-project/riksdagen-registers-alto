@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_xhu3n0uw_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="2124" HEIGHT="2666" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="2124" HEIGHT="2666">
+				<ComposedBlock ID="cblock_0" HPOS="1931" VPOS="14" WIDTH="53" HEIGHT="25">
+					<TextBlock ID="block_0" HPOS="1931" VPOS="14" WIDTH="53" HEIGHT="25">
+						<TextLine ID="line_0" HPOS="1931" VPOS="14" WIDTH="53" HEIGHT="25">
+							<String ID="string_0" HPOS="1931" VPOS="14" WIDTH="53" HEIGHT="25" WC="0.18" CONTENT="HI"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<Illustration ID="cblock_1" HPOS="0" VPOS="2573" WIDTH="0" HEIGHT="57"></Illustration>
+				<Illustration ID="cblock_2" HPOS="0" VPOS="1599" WIDTH="0" HEIGHT="79"></Illustration>
+				<Illustration ID="cblock_3" HPOS="0" VPOS="1755" WIDTH="0" HEIGHT="58"></Illustration>
+				<Illustration ID="cblock_4" HPOS="0" VPOS="1837" WIDTH="0" HEIGHT="50"></Illustration>
+				<Illustration ID="cblock_5" HPOS="0" VPOS="1891" WIDTH="0" HEIGHT="153"></Illustration>
+				<ComposedBlock ID="cblock_6" HPOS="1093" VPOS="1664" WIDTH="7" HEIGHT="18">
+					<TextBlock ID="block_1" HPOS="1093" VPOS="1664" WIDTH="7" HEIGHT="18">
+						<TextLine ID="line_1" HPOS="1093" VPOS="1664" WIDTH="7" HEIGHT="18">
+							<String ID="string_1" HPOS="1093" VPOS="1664" WIDTH="7" HEIGHT="18" WC="0.49" CONTENT="ne"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_7" HPOS="1086" VPOS="1735" WIDTH="79" HEIGHT="19">
+					<TextBlock ID="block_2" HPOS="1086" VPOS="1735" WIDTH="79" HEIGHT="19">
+						<TextLine ID="line_2" HPOS="1086" VPOS="1735" WIDTH="79" HEIGHT="19">
+							<String ID="string_2" HPOS="1086" VPOS="1735" WIDTH="79" HEIGHT="19" WC="0.0" CONTENT="frgsdlr"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

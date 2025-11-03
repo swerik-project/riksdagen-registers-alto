@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_71drnr1s_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1920" HEIGHT="2830" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1920" HEIGHT="2830">
+				<Illustration ID="cblock_0" HPOS="722" VPOS="1335" WIDTH="141" HEIGHT="252"></Illustration>
+				<ComposedBlock ID="cblock_1" HPOS="847" VPOS="1359" WIDTH="282" HEIGHT="53">
+					<TextBlock ID="block_0" HPOS="847" VPOS="1359" WIDTH="282" HEIGHT="53">
+						<TextLine ID="line_0" HPOS="847" VPOS="1363" WIDTH="122" HEIGHT="49">
+							<String ID="string_0" HPOS="847" VPOS="1363" WIDTH="122" HEIGHT="49" WC="0.33" CONTENT="€."/><SP WIDTH="-43" VPOS="1363" HPOS="969"/>
+							<String ID="string_1" HPOS="926" VPOS="1359" WIDTH="48" HEIGHT="58" WC="0.61" CONTENT="Lo"/>
+						</TextLine>
+						<TextLine ID="line_1" HPOS="974" VPOS="1359" WIDTH="155" HEIGHT="48">
+							<String ID="string_2" HPOS="974" VPOS="1359" WIDTH="155" HEIGHT="48" WC="0.15" CONTENT="kala,"/><SP WIDTH="-17" VPOS="1359" HPOS="1129"/>
+							<String ID="string_3" HPOS="1112" VPOS="1355" WIDTH="19" HEIGHT="57" WC="0.26" CONTENT="+"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_2" HPOS="768" VPOS="1415" WIDTH="409" HEIGHT="334">
+					<TextBlock ID="block_1" HPOS="768" VPOS="1419" WIDTH="409" HEIGHT="330">
+						<TextLine ID="line_2" HPOS="768" VPOS="1428" WIDTH="37" HEIGHT="39">
+							<String ID="string_4" HPOS="768" VPOS="1428" WIDTH="37" HEIGHT="39" WC="0.52" CONTENT="bk"/>
+						</TextLine>
+						<TextLine ID="line_3" HPOS="794" VPOS="1433" WIDTH="320" HEIGHT="127">
+							<String ID="string_5" HPOS="794" VPOS="1511" WIDTH="33" HEIGHT="20" WC="0.0" CONTENT="-"/><SP WIDTH="13" VPOS="1511" HPOS="827"/>
+							<String ID="string_6" HPOS="840" VPOS="1440" WIDTH="212" HEIGHT="120" WC="0.6" CONTENT="ee"/><SP WIDTH="57" VPOS="1440" HPOS="1052"/>
+							<String ID="string_7" HPOS="1109" VPOS="1433" WIDTH="5" HEIGHT="7" WC="0.64" CONTENT="|"/>
+						</TextLine>
+						<TextLine ID="line_4" HPOS="886" VPOS="1415" WIDTH="291" HEIGHT="189">
+							<String ID="string_8" HPOS="886" VPOS="1415" WIDTH="291" HEIGHT="189" WC="0.12" CONTENT="crisis)"/>
+						</TextLine>
+						<TextLine ID="line_5" HPOS="910" VPOS="1636" WIDTH="150" HEIGHT="113">
+							<String ID="string_9" HPOS="910" VPOS="1636" WIDTH="150" HEIGHT="113" WC="0.84" CONTENT="Oh"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_3" HPOS="1313" VPOS="2093" WIDTH="288" HEIGHT="89">
+					<TextBlock ID="block_2" HPOS="1313" VPOS="2093" WIDTH="288" HEIGHT="89">
+						<TextLine ID="line_6" HPOS="1313" VPOS="2093" WIDTH="288" HEIGHT="89">
+							<String ID="string_10" HPOS="1313" VPOS="2093" WIDTH="288" HEIGHT="89" WC="0.0" CONTENT="TRYIT"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_4" HPOS="1311" VPOS="2216" WIDTH="345" HEIGHT="26"></GraphicalElement >
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

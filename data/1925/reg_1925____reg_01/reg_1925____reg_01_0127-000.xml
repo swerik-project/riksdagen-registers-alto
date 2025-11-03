@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_i0a2_ksn_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1876" HEIGHT="2858" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1876" HEIGHT="2858">
+				<ComposedBlock ID="cblock_0" HPOS="146" VPOS="521" WIDTH="1520" HEIGHT="110">
+					<TextBlock ID="block_0" HPOS="146" VPOS="521" WIDTH="1520" HEIGHT="110">
+						<TextLine ID="line_0" HPOS="146" VPOS="521" WIDTH="1520" HEIGHT="110">
+							<String ID="string_0" HPOS="146" VPOS="521" WIDTH="1520" HEIGHT="110" WC="0.89" CONTENT="RIKSDAGSREGISTER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_1" HPOS="352" VPOS="857" WIDTH="1122" HEIGHT="63">
+					<TextBlock ID="block_1" HPOS="352" VPOS="857" WIDTH="1122" HEIGHT="63">
+						<TextLine ID="line_1" HPOS="352" VPOS="857" WIDTH="1122" HEIGHT="63">
+							<String ID="string_1" HPOS="352" VPOS="857" WIDTH="390" HEIGHT="60" WC="0.91" CONTENT="LAGTIMA"/><SP WIDTH="38" VPOS="857" HPOS="742"/>
+							<String ID="string_2" HPOS="780" VPOS="858" WIDTH="492" HEIGHT="60" WC="0.95" CONTENT="RIKSDAGEN"/><SP WIDTH="37" VPOS="858" HPOS="1272"/>
+							<String ID="string_3" HPOS="1309" VPOS="857" WIDTH="165" HEIGHT="63" WC="0.93" CONTENT="1925"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_2" HPOS="884" VPOS="1293" WIDTH="43" HEIGHT="55">
+					<TextBlock ID="block_2" HPOS="884" VPOS="1293" WIDTH="43" HEIGHT="55">
+						<TextLine ID="line_2" HPOS="884" VPOS="1293" WIDTH="43" HEIGHT="55">
+							<String ID="string_4" HPOS="884" VPOS="1293" WIDTH="43" HEIGHT="55" WC="0.96" CONTENT="3"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_3" HPOS="584" VPOS="1466" WIDTH="644" HEIGHT="56">
+					<TextBlock ID="block_3" HPOS="584" VPOS="1466" WIDTH="644" HEIGHT="56">
+						<TextLine ID="line_3" HPOS="584" VPOS="1466" WIDTH="644" HEIGHT="56">
+							<String ID="string_5" HPOS="584" VPOS="1466" WIDTH="644" HEIGHT="56" WC="0.29" CONTENT="NSAKREGISTER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_4" HPOS="608" VPOS="2418" WIDTH="602" HEIGHT="114">
+					<TextBlock ID="block_4" HPOS="608" VPOS="2418" WIDTH="602" HEIGHT="114">
+						<TextLine ID="line_4" HPOS="739" VPOS="2418" WIDTH="316" HEIGHT="27">
+							<String ID="string_6" HPOS="739" VPOS="2418" WIDTH="225" HEIGHT="27" WC="0.96" CONTENT="STOCKHOLM"/><SP WIDTH="26" VPOS="2418" HPOS="964"/>
+							<String ID="string_7" HPOS="990" VPOS="2418" WIDTH="65" HEIGHT="26" WC="0.94" CONTENT="1925"/>
+						</TextLine>
+						<TextLine ID="line_5" HPOS="608" VPOS="2459" WIDTH="602" HEIGHT="28">
+							<String ID="string_8" HPOS="608" VPOS="2460" WIDTH="32" HEIGHT="26" WC="0.82" CONTENT="K."/><SP WIDTH="21" VPOS="2460" HPOS="640"/>
+							<String ID="string_9" HPOS="661" VPOS="2461" WIDTH="29" HEIGHT="25" WC="0.82" CONTENT="L."/><SP WIDTH="21" VPOS="2461" HPOS="690"/>
+							<String ID="string_10" HPOS="711" VPOS="2460" WIDTH="201" HEIGHT="27" WC="0.92" CONTENT="BECKMANS"/><SP WIDTH="29" VPOS="2460" HPOS="912"/>
+							<String ID="string_11" HPOS="941" VPOS="2459" WIDTH="269" HEIGHT="27" WC="0.86" CONTENT="BOKTRYCKERI"/>
+						</TextLine>
+						<TextLine ID="line_6" HPOS="839" VPOS="2503" WIDTH="8" HEIGHT="29">
+							<String ID="string_12" HPOS="839" VPOS="2503" WIDTH="8" HEIGHT="29" WC="0.93" CONTENT="["/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

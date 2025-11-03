@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_q1hz9jby_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1918" HEIGHT="2846" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1918" HEIGHT="2846">
+				<ComposedBlock ID="cblock_0" HPOS="660" VPOS="460" WIDTH="462" HEIGHT="68">
+					<TextBlock ID="block_0" HPOS="660" VPOS="460" WIDTH="462" HEIGHT="68">
+						<TextLine ID="line_0" HPOS="660" VPOS="460" WIDTH="462" HEIGHT="68">
+							<String ID="string_0" HPOS="660" VPOS="460" WIDTH="462" HEIGHT="68" WC="0.90" CONTENT="MATRIKEL"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_1" HPOS="843" VPOS="668" WIDTH="103" HEIGHT="31">
+					<TextBlock ID="block_1" HPOS="843" VPOS="668" WIDTH="103" HEIGHT="31">
+						<TextLine ID="line_1" HPOS="843" VPOS="668" WIDTH="103" HEIGHT="31">
+							<String ID="string_1" HPOS="843" VPOS="668" WIDTH="103" HEIGHT="31" WC="0.96" CONTENT="ÖVER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_2" HPOS="173" VPOS="820" WIDTH="1443" HEIGHT="98">
+					<TextBlock ID="block_2" HPOS="173" VPOS="820" WIDTH="1443" HEIGHT="98">
+						<TextLine ID="line_2" HPOS="173" VPOS="820" WIDTH="1443" HEIGHT="98">
+							<String ID="string_2" HPOS="173" VPOS="836" WIDTH="704" HEIGHT="82" WC="0.92" CONTENT="KAMRARNAS"/><SP WIDTH="67" VPOS="836" HPOS="877"/>
+							<String ID="string_3" HPOS="944" VPOS="820" WIDTH="672" HEIGHT="98" WC="0.96" CONTENT="LEDAMÖTER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_3" HPOS="408" VPOS="1236" WIDTH="979" HEIGHT="54">
+					<TextBlock ID="block_3" HPOS="408" VPOS="1236" WIDTH="979" HEIGHT="54">
+						<TextLine ID="line_3" HPOS="408" VPOS="1236" WIDTH="979" HEIGHT="54">
+							<String ID="string_4" HPOS="408" VPOS="1236" WIDTH="339" HEIGHT="54" WC="0.92" CONTENT="LAGTIMA"/><SP WIDTH="37" VPOS="1236" HPOS="747"/>
+							<String ID="string_5" HPOS="784" VPOS="1236" WIDTH="427" HEIGHT="53" WC="0.96" CONTENT="RIKSDAGEN"/><SP WIDTH="38" VPOS="1236" HPOS="1211"/>
+							<String ID="string_6" HPOS="1249" VPOS="1236" WIDTH="138" HEIGHT="53" WC="0.93" CONTENT="1930"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_4" HPOS="624" VPOS="2410" WIDTH="545" HEIGHT="65">
+					<TextBlock ID="block_4" HPOS="624" VPOS="2410" WIDTH="545" HEIGHT="65">
+						<TextLine ID="line_4" HPOS="748" VPOS="2410" WIDTH="299" HEIGHT="23">
+							<String ID="string_7" HPOS="748" VPOS="2412" WIDTH="196" HEIGHT="21" WC="0.95" CONTENT="STOCKHOLM"/><SP WIDTH="28" VPOS="2412" HPOS="944"/>
+							<String ID="string_8" HPOS="972" VPOS="2410" WIDTH="75" HEIGHT="21" WC="0.94" CONTENT="1930"/>
+						</TextLine>
+						<TextLine ID="line_5" HPOS="624" VPOS="2454" WIDTH="545" HEIGHT="21">
+							<String ID="string_9" HPOS="624" VPOS="2454" WIDTH="30" HEIGHT="21" WC="0.90" CONTENT="K."/><SP WIDTH="25" VPOS="2454" HPOS="654"/>
+							<String ID="string_10" HPOS="679" VPOS="2454" WIDTH="27" HEIGHT="21" WC="0.86" CONTENT="L."/><SP WIDTH="25" VPOS="2454" HPOS="706"/>
+							<String ID="string_11" HPOS="731" VPOS="2454" WIDTH="177" HEIGHT="21" WC="0.93" CONTENT="BECKMANS"/><SP WIDTH="24" VPOS="2454" HPOS="908"/>
+							<String ID="string_12" HPOS="932" VPOS="2454" WIDTH="237" HEIGHT="21" WC="0.90" CONTENT="BOKTRYCKERI"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

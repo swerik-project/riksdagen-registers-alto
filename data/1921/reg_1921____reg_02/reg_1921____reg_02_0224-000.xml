@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_4tazu_74_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="2212" HEIGHT="2626" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="2212" HEIGHT="2626">
+				<ComposedBlock ID="cblock_0" HPOS="802" VPOS="369" WIDTH="460" HEIGHT="67">
+					<TextBlock ID="block_0" HPOS="802" VPOS="369" WIDTH="460" HEIGHT="67">
+						<TextLine ID="line_0" HPOS="802" VPOS="369" WIDTH="460" HEIGHT="67">
+							<String ID="string_0" HPOS="802" VPOS="369" WIDTH="460" HEIGHT="67" WC="0.88" CONTENT="MATRIKEL"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_1" HPOS="985" VPOS="574" WIDTH="101" HEIGHT="32">
+					<TextBlock ID="block_1" HPOS="985" VPOS="574" WIDTH="101" HEIGHT="32">
+						<TextLine ID="line_1" HPOS="985" VPOS="574" WIDTH="101" HEIGHT="32">
+							<String ID="string_1" HPOS="985" VPOS="574" WIDTH="101" HEIGHT="32" WC="0.96" CONTENT="ÖVER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_2" HPOS="315" VPOS="702" WIDTH="1441" HEIGHT="123">
+					<TextBlock ID="block_2" HPOS="315" VPOS="702" WIDTH="1441" HEIGHT="123">
+						<TextLine ID="line_2" HPOS="315" VPOS="702" WIDTH="1441" HEIGHT="123">
+							<String ID="string_2" HPOS="315" VPOS="740" WIDTH="703" HEIGHT="82" WC="0.92" CONTENT="KAMRARNAS"/><SP WIDTH="67" VPOS="740" HPOS="1018"/>
+							<String ID="string_3" HPOS="1085" VPOS="702" WIDTH="671" HEIGHT="123" WC="0.96" CONTENT="LEDAMÖTER"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_3" HPOS="1004" VPOS="976" WIDTH="65" HEIGHT="26">
+					<TextBlock ID="block_3" HPOS="1004" VPOS="976" WIDTH="65" HEIGHT="26">
+						<TextLine ID="line_3" HPOS="1004" VPOS="976" WIDTH="65" HEIGHT="26">
+							<String ID="string_4" HPOS="1004" VPOS="976" WIDTH="65" HEIGHT="26" WC="0.96" CONTENT="VID"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_4" HPOS="548" VPOS="1138" WIDTH="972" HEIGHT="56">
+					<TextBlock ID="block_4" HPOS="548" VPOS="1138" WIDTH="972" HEIGHT="56">
+						<TextLine ID="line_4" HPOS="548" VPOS="1138" WIDTH="972" HEIGHT="56">
+							<String ID="string_5" HPOS="548" VPOS="1138" WIDTH="338" HEIGHT="54" WC="0.89" CONTENT="LAGTIMA"/><SP WIDTH="38" VPOS="1138" HPOS="886"/>
+							<String ID="string_6" HPOS="924" VPOS="1139" WIDTH="424" HEIGHT="55" WC="0.95" CONTENT="RIKSDAGEN"/><SP WIDTH="39" VPOS="1139" HPOS="1348"/>
+							<String ID="string_7" HPOS="1387" VPOS="1141" WIDTH="133" HEIGHT="53" WC="0.96" CONTENT="1921"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<ComposedBlock ID="cblock_5" HPOS="761" VPOS="2249" WIDTH="546" HEIGHT="109">
+					<TextBlock ID="block_5" HPOS="761" VPOS="2249" WIDTH="546" HEIGHT="109">
+						<TextLine ID="line_5" HPOS="886" VPOS="2249" WIDTH="298" HEIGHT="24">
+							<String ID="string_8" HPOS="886" VPOS="2251" WIDTH="197" HEIGHT="22" WC="0.86" CONTENT="STOCKHOLM"/><SP WIDTH="26" VPOS="2251" HPOS="1083"/>
+							<String ID="string_9" HPOS="1109" VPOS="2249" WIDTH="75" HEIGHT="24" WC="0.77" CONTENT="13921"/>
+						</TextLine>
+						<TextLine ID="line_6" HPOS="761" VPOS="2290" WIDTH="546" HEIGHT="26">
+							<String ID="string_10" HPOS="761" VPOS="2290" WIDTH="31" HEIGHT="24" WC="0.87" CONTENT="K."/><SP WIDTH="25" VPOS="2290" HPOS="792"/>
+							<String ID="string_11" HPOS="817" VPOS="2293" WIDTH="27" HEIGHT="22" WC="0.89" CONTENT="L."/><SP WIDTH="25" VPOS="2293" HPOS="844"/>
+							<String ID="string_12" HPOS="869" VPOS="2294" WIDTH="177" HEIGHT="21" WC="0.93" CONTENT="BECKMANS"/><SP WIDTH="23" VPOS="2294" HPOS="1046"/>
+							<String ID="string_13" HPOS="1069" VPOS="2293" WIDTH="238" HEIGHT="23" WC="0.91" CONTENT="BOKTRYCKERI"/>
+						</TextLine>
+						<TextLine ID="line_7" HPOS="971" VPOS="2328" WIDTH="132" HEIGHT="30">
+							<String ID="string_14" HPOS="971" VPOS="2328" WIDTH="75" HEIGHT="30" WC="0.95" CONTENT="[1486"/><SP WIDTH="15" VPOS="2328" HPOS="1046"/>
+							<String ID="string_15" HPOS="1061" VPOS="2328" WIDTH="42" HEIGHT="30" WC="0.78" CONTENT="21)"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

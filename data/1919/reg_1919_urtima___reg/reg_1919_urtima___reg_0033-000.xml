@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_2zzlngrx_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="2150" HEIGHT="2628" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="2150" HEIGHT="2628">
+				<ComposedBlock ID="cblock_0" HPOS="6" VPOS="1619" WIDTH="31" HEIGHT="18">
+					<TextBlock ID="block_0" HPOS="6" VPOS="1619" WIDTH="31" HEIGHT="18">
+						<TextLine ID="line_0" HPOS="6" VPOS="1619" WIDTH="31" HEIGHT="18">
+							<String ID="string_0" HPOS="6" VPOS="1619" WIDTH="31" HEIGHT="18" WC="0.33" CONTENT="ri"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<Illustration ID="cblock_1" HPOS="6" VPOS="2204" WIDTH="90" HEIGHT="159"></Illustration>
+				<Illustration ID="cblock_2" HPOS="12" VPOS="2482" WIDTH="49" HEIGHT="110"></Illustration>
+				<Illustration ID="cblock_3" HPOS="30" VPOS="60" WIDTH="82" HEIGHT="88"></Illustration>
+				<Illustration ID="cblock_4" HPOS="0" VPOS="629" WIDTH="21" HEIGHT="15"></Illustration>
+				<Illustration ID="cblock_5" HPOS="348" VPOS="1904" WIDTH="64" HEIGHT="48"></Illustration>
+				<Illustration ID="cblock_6" HPOS="312" VPOS="2502" WIDTH="335" HEIGHT="110"></Illustration>
+				<Illustration ID="cblock_7" HPOS="547" VPOS="24" WIDTH="120" HEIGHT="69"></Illustration>
+				<Illustration ID="cblock_8" HPOS="861" VPOS="2564" WIDTH="68" HEIGHT="52"></Illustration>
+				<Illustration ID="cblock_9" HPOS="891" VPOS="46" WIDTH="37" HEIGHT="36"></Illustration>
+				<Illustration ID="cblock_10" HPOS="1332" VPOS="18" WIDTH="43" HEIGHT="38"></Illustration>
+				<Illustration ID="cblock_11" HPOS="1841" VPOS="49" WIDTH="57" HEIGHT="33"></Illustration>
+				<Illustration ID="cblock_12" HPOS="1521" VPOS="1076" WIDTH="34" HEIGHT="38"></Illustration>
+				<Illustration ID="cblock_13" HPOS="2076" VPOS="1924" WIDTH="28" HEIGHT="21"></Illustration>
+				<Illustration ID="cblock_14" HPOS="2060" VPOS="2113" WIDTH="30" HEIGHT="31"></Illustration>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

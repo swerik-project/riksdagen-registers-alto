@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_npd1a8zd_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1878" HEIGHT="2790" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1878" HEIGHT="2790">
+				<Illustration ID="cblock_0" HPOS="0" VPOS="846" WIDTH="24" HEIGHT="18"></Illustration>
+				<Illustration ID="cblock_1" HPOS="0" VPOS="940" WIDTH="49" HEIGHT="311"></Illustration>
+				<Illustration ID="cblock_2" HPOS="0" VPOS="1394" WIDTH="46" HEIGHT="80"></Illustration>
+				<Illustration ID="cblock_3" HPOS="0" VPOS="1633" WIDTH="33" HEIGHT="34"></Illustration>
+				<Illustration ID="cblock_4" HPOS="0" VPOS="1771" WIDTH="54" HEIGHT="312"></Illustration>
+				<Illustration ID="cblock_5" HPOS="3" VPOS="2166" WIDTH="29" HEIGHT="22"></Illustration>
+				<Illustration ID="cblock_6" HPOS="14" VPOS="2268" WIDTH="74" HEIGHT="301"></Illustration>
+				<Illustration ID="cblock_7" HPOS="61" VPOS="2664" WIDTH="58" HEIGHT="109"></Illustration>
+				<Illustration ID="cblock_8" HPOS="1832" VPOS="2340" WIDTH="46" HEIGHT="28"></Illustration>
+				<Illustration ID="cblock_9" HPOS="1530" VPOS="2491" WIDTH="36" HEIGHT="32"></Illustration>
+				<Illustration ID="cblock_10" HPOS="1543" VPOS="2616" WIDTH="11" HEIGHT="12"></Illustration>
+				<Illustration ID="cblock_11" HPOS="1602" VPOS="2425" WIDTH="271" HEIGHT="349"></Illustration>
+				<Illustration ID="cblock_12" HPOS="1464" VPOS="2755" WIDTH="16" HEIGHT="28"></Illustration>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

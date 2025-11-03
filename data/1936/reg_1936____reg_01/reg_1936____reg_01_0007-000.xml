@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/tmp/tess_s73fs29g_input.PNG</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>tesseract 5.3.0</softwareName>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="1914" HEIGHT="2832" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="1914" HEIGHT="2832">
+				<ComposedBlock ID="cblock_0" HPOS="172" VPOS="1076" WIDTH="1591" HEIGHT="47">
+					<TextBlock ID="block_0" HPOS="172" VPOS="1076" WIDTH="1591" HEIGHT="47">
+						<TextLine ID="line_0" HPOS="172" VPOS="1076" WIDTH="1591" HEIGHT="47">
+							<String ID="string_0" HPOS="172" VPOS="1086" WIDTH="10" HEIGHT="27" WC="0.93" CONTENT="I"/><SP WIDTH="18" VPOS="1086" HPOS="182"/>
+							<String ID="string_1" HPOS="200" VPOS="1086" WIDTH="275" HEIGHT="36" WC="0.91" CONTENT="hänvisningarna"/><SP WIDTH="15" VPOS="1086" HPOS="475"/>
+							<String ID="string_2" HPOS="490" VPOS="1085" WIDTH="46" HEIGHT="27" WC="0.93" CONTENT="till"/><SP WIDTH="20" VPOS="1085" HPOS="536"/>
+							<String ID="string_3" HPOS="556" VPOS="1085" WIDTH="185" HEIGHT="27" WC="0.90" CONTENT="kamrarnas"/><SP WIDTH="16" VPOS="1085" HPOS="741"/>
+							<String ID="string_4" HPOS="757" VPOS="1084" WIDTH="156" HEIGHT="37" WC="0.95" CONTENT="protokoll"/><SP WIDTH="17" VPOS="1084" HPOS="913"/>
+							<String ID="string_5" HPOS="930" VPOS="1093" WIDTH="96" HEIGHT="28" WC="0.92" CONTENT="anger"/><SP WIDTH="20" VPOS="1093" HPOS="1026"/>
+							<String ID="string_6" HPOS="1046" VPOS="1084" WIDTH="30" HEIGHT="34" WC="0.87" CONTENT="d,"/><SP WIDTH="17" VPOS="1084" HPOS="1076"/>
+							<String ID="string_7" HPOS="1093" VPOS="1085" WIDTH="49" HEIGHT="26" WC="0.96" CONTENT="att"/><SP WIDTH="19" VPOS="1085" HPOS="1142"/>
+							<String ID="string_8" HPOS="1161" VPOS="1076" WIDTH="179" HEIGHT="47" WC="0.96" CONTENT="diskussion"/><SP WIDTH="16" VPOS="1076" HPOS="1340"/>
+							<String ID="string_9" HPOS="1356" VPOS="1083" WIDTH="77" HEIGHT="28" WC="0.96" CONTENT="eller"/><SP WIDTH="19" VPOS="1083" HPOS="1433"/>
+							<String ID="string_10" HPOS="1452" VPOS="1076" WIDTH="144" HEIGHT="43" WC="0.96" CONTENT="yttrande"/><SP WIDTH="19" VPOS="1076" HPOS="1596"/>
+							<String ID="string_11" HPOS="1615" VPOS="1084" WIDTH="54" HEIGHT="35" WC="0.96" CONTENT="ägt"/><SP WIDTH="15" VPOS="1084" HPOS="1669"/>
+							<String ID="string_12" HPOS="1684" VPOS="1081" WIDTH="79" HEIGHT="29" WC="0.96" CONTENT="rum."/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>
